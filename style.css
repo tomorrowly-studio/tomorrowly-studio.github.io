@@ -189,3 +189,49 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-
   html { scroll-behavior: auto; }
   .matrix button { transition: none; }
 }
+
+/* Ideas and vault */
+.qmark { width: 34px; height: 34px; flex: none; }
+.qmark.big { width: 92px; height: 92px; }
+.igrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-top: 24px; }
+.iseason { padding: 8px 0 48px; }
+.iseason h2 { font-size: clamp(24px, 2.6vw, 30px); letter-spacing: -0.02em; line-height: 1.12; font-weight: 800; margin: 24px 0 6px; }
+.iseason h2 a { color: inherit; text-decoration: none; }
+.iseason h2 a:hover { color: var(--blue); }
+.icard { position: relative; display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: inherit; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--qc); border-radius: 18px; padding: 18px 20px 20px; }
+.icard:hover h3 { color: var(--blue); }
+.icard .qmark { margin-bottom: 6px; }
+.icard h3 { font-size: 21px; line-height: 1.15; letter-spacing: -0.015em; font-weight: 780; margin: 0; }
+.icard p { margin: 0; font-size: 16px; color: var(--slate); }
+.icard .iworld { font-size: 14px; font-weight: 650; color: var(--ink); }
+.iopen { margin-top: auto; padding-top: 10px; font-size: 15px; font-weight: 700; color: var(--blue); }
+.icard.locked { background: var(--mist); border-color: var(--mist); border-top-color: var(--qc); }
+.icard.locked .blur { filter: blur(6px); user-select: none; pointer-events: none; display: flex; flex-direction: column; gap: 6px; }
+.ilock { margin-top: auto; padding-top: 10px; display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: var(--ink); }
+.ilock svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.idea-head { padding: clamp(40px, 7vw, 88px) 0 clamp(20px, 3vw, 32px); }
+.idea-top { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 40px; align-items: end; }
+.idea-head h1 { font-size: clamp(40px, 6.4vw, 76px); line-height: .98; letter-spacing: -0.035em; font-weight: 800; max-width: 16ch; margin: 0 0 20px; }
+.imeta { font-size: 15px; color: var(--slate); margin: 0 0 14px; }
+.where { display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--slate); font-size: 15px; }
+.where strong { color: var(--ink); }
+.where:hover strong { color: var(--blue); }
+.idea-head { border-bottom: 1px solid var(--line); }
+.locked-note a { font-weight: 650; }
+.vault { background: var(--ink); color: #fff; padding: clamp(48px, 7vw, 80px) 0; }
+.vault-in { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+.vault h2 { font-size: clamp(28px, 3.4vw, 40px); letter-spacing: -0.025em; line-height: 1.05; font-weight: 850; margin: 0 0 14px; }
+.vault p { color: #C4C8CF; margin: 0 0 18px; max-width: 46ch; }
+.unlock { display: inline-block; background: #fff; color: var(--ink); font-weight: 750; text-decoration: none; border-radius: 999px; padding: 12px 22px; }
+.unlock:hover { background: #A9C3F5; }
+.soon { display: none; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); border-radius: 18px; padding: 22px; }
+.soon:target, .vault-in:has(.unlock:focus) .soon { display: block; }
+.soon:target { outline: none; }
+.soon .soon-h { color: #fff; font-weight: 800; font-size: 20px; margin-bottom: 8px; }
+.soon .follow { display: flex; gap: 18px; flex-wrap: wrap; margin: 12px 0 0; }
+.soon a:not(.vbtn) { color: #A9C3F5; font-weight: 700; }
+@media (max-width: 760px) {
+  .idea-top, .vault-in { grid-template-columns: 1fr; }
+  .where { flex-direction: row; align-items: center; }
+  .qmark.big { width: 64px; height: 64px; }
+}
