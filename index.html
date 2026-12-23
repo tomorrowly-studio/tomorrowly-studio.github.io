@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Forkcast | Four futures, one question</title>
 <meta name="description" content="Forkcast is a short video series that maps four futures for one big question per season, with sourced facts and the startup ideas each future would need.">
 <meta name="theme-color" content="#FFFFFF">
@@ -78,18 +80,6 @@
     <a href="impressum.html">Impressum</a>
   </nav>
 </div></footer>
-<script>
-(function () {
-  var grid = document.querySelector('.matrix-grid');
-  if (!grid) return;
-  var note = document.querySelector('.matrix-note');
-  grid.addEventListener('click', function (e) {
-    var btn = e.target.closest('button');
-    if (!btn) return;
-    grid.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-    note.textContent = btn.dataset.note;
-  });
-})();
-</script>
+<script src="js/home.js"></script>
 </body>
 </html>

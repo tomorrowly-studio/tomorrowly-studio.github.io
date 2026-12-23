@@ -235,3 +235,5 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-
   .where { flex-direction: row; align-items: center; }
   .qmark.big { width: 64px; height: 64px; }
 }
+.authcode { word-break: break-all; font-size: 16px; background: var(--mist); padding: 12px 14px; border-radius: 12px; display: block; }
+.q-a { --qc: #1E5BD8; } .q-b { --qc: #A9C3F5; } .q-c { --qc: #C4C8CF; } .q-d { --qc: #1C1E22; }
