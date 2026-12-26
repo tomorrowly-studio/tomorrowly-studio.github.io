@@ -9,68 +9,96 @@
 <meta name="description" content="Forkcast is a short video series that maps four futures for one big question per season, with sourced facts and the startup ideas each future would need.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
 <header class="site-head"><div class="wrap">
   <a class="brand" href="index.html"><img src="logo.svg" alt="Forkcast" width="110" height="22"></a>
   <nav aria-label="Main">
     <a href="journal/index.html">Journal</a>
     <a href="ideas/index.html">Ideas</a>
-    <a href="index.html#how">How it works</a>
+    <a href="#how">How it works</a>
   </nav>
 </div></header>
 <main>
 <a class="idea-bar" href="ideas/index.html"><span class="wrap"><span>The startup ideas from our videos live here</span><span class="idea-bar-btn">See the ideas &rarr;</span></span></a>
 <section class="hero"><div class="wrap">
-  <div>
+  <div class="hero-text">
+    <p class="kicker">A short video series about the future</p>
     <h1>Four futures.<br>One question.</h1>
-    <p>Forkcast is a short video series about the future. Each season takes one big question and maps four ways it could turn out.</p>
+    <p class="lede">What will your life look like in 2040? Each season we take one big question and map four ways it could turn out, with every source and the startups each future would need.</p>
+    <p class="actions"><a class="btn" href="journal/index.html">Read the journal</a><a class="btn ghost" href="#how">How it works</a></p>
   </div>
-  <figure class="matrix" aria-label="The four futures of a season">
-    <div class="matrix-grid" role="group" aria-label="Pick a future">
-      <button type="button" aria-pressed="false" data-note="The second force takes off, the first stalls. Often the most surprising world."><strong>Future A</strong>First weak, second strong</button>
-      <button type="button" aria-pressed="true" data-note="Both forces push hard. Usually the boldest world of the season."><strong>Future B</strong>Both drivers strong</button>
-      <button type="button" aria-pressed="false" data-note="Neither force takes off. This world looks most like today."><strong>Future C</strong>Both drivers weak</button>
-      <button type="button" aria-pressed="false" data-note="The first force wins, the second stalls. The world tilts one way."><strong>Future D</strong>First strong, second weak</button>
+  <figure class="stage-wrap">
+    <div class="stage" id="stage">
+      <div class="plane" id="plane">
+        <span class="plate"></span>
+        <span class="axis ax-x"></span><span class="axis ax-y"></span>
+        <span class="plane-label lx">First force</span><span class="plane-label ly">Second force</span>
+        <button type="button" class="slab q-lt cv1" data-name="Future A" data-line="First force weak, second strong. Often the most surprising world."><span class="sr-only">Future A</span></button><span class="shd q-lt"></span>
+        <button type="button" class="slab q-rt cv2" data-name="Future B" data-line="Both forces strong. Usually the boldest world of the season."><span class="sr-only">Future B</span></button><span class="shd q-rt"></span>
+        <button type="button" class="slab q-lb cv3" data-name="Future C" data-line="Both forces weak. This world looks most like today."><span class="sr-only">Future C</span></button><span class="shd q-lb"></span>
+        <button type="button" class="slab q-rb cv4" data-name="Future D" data-line="First force strong, second weak. The world tilts one way."><span class="sr-only">Future D</span></button><span class="shd q-rb"></span>
+      </div>
     </div>
-    <figcaption class="matrix-note" aria-live="polite">Both forces push hard. Usually the boldest world of the season.</figcaption>
+    <figcaption class="stage-cap" aria-live="polite"><strong id="capName">Future B</strong><span id="capLine">Both forces strong. Usually the boldest world of the season.</span></figcaption>
   </figure>
 </div></section>
 
-<section class="band mist" id="how"><div class="wrap">
-  <h2>How an episode works</h2>
-  <ol class="steps">
-    <li><h3>The question</h3><p>One big question about food, cities, work, energy or health.</p></li>
-    <li><h3>Two drivers</h3><p>Two real, sourced forces that will shape the answer and could go either way.</p></li>
-    <li><h3>The matrix</h3><p>Crossing the two drivers gives four distinct futures.</p></li>
-    <li><h3>Inside one future</h3><p>What everyday life could look like, and what it would take to get there.</p></li>
-    <li><h3>Startup ideas</h3><p>The companies that future would need, from research to regulation.</p></li>
-  </ol>
-</div></section>
+<section class="how" id="how">
+  <div class="how-pin"><div class="wrap how-inner">
+    <h2>How an episode works</h2>
+    <div class="how-grid">
+      <div class="how-visual" aria-hidden="true">
+        <div class="hv" id="hv" data-step="1">
+          <div class="hv-q">One big question</div>
+          <div class="hv-m">
+            <span class="hv-ax hv-ax-x"></span><span class="hv-ax hv-ax-y"></span>
+            <span class="hv-l hv-lx">First force</span><span class="hv-l hv-ly">Second force</span>
+            <span class="hv-t t1 cv5"></span><span class="hv-t t2 cv6"></span><span class="hv-t t3 cv7"></span><span class="hv-t t4 cv8"></span>
+            <div class="hv-life"><span class="hv-year">2040</span><span class="hv-line w1"></span><span class="hv-line w2"></span><span class="hv-line w3"></span></div>
+            <div class="hv-ideas"><span>Problem</span><span>Solution</span><span>Who pays</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="how-text">
+        <ol class="how-steps">
+          <li data-step="1" class="current"><span class="n">1 of 5</span><h3>The question</h3><p>One big question about food, cities, work, energy or health. Something that will touch your life by 2040.</p></li>
+          <li data-step="2"><span class="n">2 of 5</span><h3>Two forces</h3><p>We look at every force that could shape the answer and keep the two with the biggest impact and the most open outcome. Each one is backed by sources.</p></li>
+          <li data-step="3"><span class="n">3 of 5</span><h3>The matrix</h3><p>Crossing the two forces gives four distinct futures. None of them is a forecast. Together they show the range.</p></li>
+          <li data-step="4"><span class="n">4 of 5</span><h3>Inside one future</h3><p>Each episode walks through one of them. What everyday life could feel like, and what would have to happen first.</p></li>
+          <li data-step="5"><span class="n">5 of 5</span><h3>Startup ideas</h3><p>Every future needs new companies. We sketch the problem, the solution and who would pay for it.</p></li>
+        </ol>
+        <div class="how-progress" role="group" aria-label="Steps">
+          <button type="button" data-go="1" aria-label="Step 1"></button><button type="button" data-go="2" aria-label="Step 2"></button><button type="button" data-go="3" aria-label="Step 3"></button><button type="button" data-go="4" aria-label="Step 4"></button><button type="button" data-go="5" aria-label="Step 5"></button>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</section>
 
-<section class="band"><div class="wrap">
-  <h2>What you can rely on</h2>
+<section class="rely"><div class="wrap">
+  <p class="statement" id="statement">Every fact comes with a source. Every future shows what would have to happen first. And when AI helped make a video, we say so.</p>
   <div class="promises">
-    <div><h3>Every fact is sourced</h3><p>Every claim in an episode comes with a source. If we can't back something up, we leave it out.</p></div>
-    <div><h3>Every future is a scenario</h3><p>Each episode shows what would have to happen for that world to become real. Nobody knows which one will.</p></div>
-    <div><h3>AI is labeled</h3><p>Visuals and voices are partly AI-generated, and we say so on every platform.</p></div>
+    <div><h3>Sourced</h3><p>Every claim links to where it comes from. If we can't back something up, it does not go in.</p></div>
+    <div><h3>Scenarios</h3><p>Each future shows what would have to happen for it to become real. Nobody knows which one will.</p></div>
+    <div><h3>Labeled</h3><p>Visuals and voices are partly AI generated, and we label them on every platform.</p></div>
   </div>
 </div></section>
 
 <section class="band journal-band" id="journal"><div class="wrap">
   <h2>From the journal</h2>
-  <p class="band-lede">Every season gets a full write up. The matrix, all four futures, the startup ideas and every single source.</p>
+  <p class="band-lede">Every season gets a full write up with the matrix, all four futures, the startup ideas and every source.</p>
 <!-- JOURNAL-TEASER:START -->
 <p class="teaser-empty">The first season is in the making. Every analysis will live here, with all sources.</p>
 <!-- JOURNAL-TEASER:END -->
-  <p><a class="more" href="journal/index.html">Open the journal</a></p>
+  <p><a class="btn ghost" href="journal/index.html">Open the journal</a></p>
 </div></section>
 
-<section class="band mist closing"><div class="wrap">
+<section class="closing"><div class="wrap">
   <h2>Coming soon</h2>
-  <p>Forkcast launches on TikTok, YouTube and Instagram. Episodes are published by Forkcast Publisher, our internal tool, after a person has approved each season.</p>
+  <p>Forkcast launches on TikTok, YouTube and Instagram. Each season goes out only after a person has checked and approved it.</p>
 </div></section>
 </main>
 <footer class="site-foot"><div class="wrap">
@@ -81,6 +109,6 @@
     <a href="impressum.html">Impressum</a>
   </nav>
 </div></footer>
-<script src="js/home.js"></script>
+<script src="site.js" defer></script>
 </body>
 </html>
