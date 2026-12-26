@@ -51,34 +51,18 @@
     startIdle();
   }
 
-  // How it works: the section is pinned, scroll progress through it picks the step.
-  // Visual, text and progress all follow the same number, so they cannot drift apart.
-  var how = document.getElementById('how'), hv = document.getElementById('hv');
-  if (how && hv) {
-    var items = how.querySelectorAll('.how-steps li'), bars = how.querySelectorAll('.how-progress button');
-    var n = items.length, cur = 0;
-    function setStep(k) {
-      if (k === cur) return;
-      cur = k;
-      hv.dataset.step = k;
-      items.forEach(function (li, i) { li.classList.toggle('current', i === k - 1); });
-      bars.forEach(function (b, i) { b.classList.toggle('done', i < k); b.setAttribute('aria-current', i === k - 1 ? 'step' : 'false'); });
-    }
-    function onHow() {
-      var r = how.getBoundingClientRect(), span = r.height - window.innerHeight;
-      var p = span > 0 ? Math.min(0.999, Math.max(0, -r.top / span)) : 0;
-      setStep(Math.floor(p * n) + 1);
-    }
-    bars.forEach(function (b) {
-      b.addEventListener('click', function () {
-        var span = how.offsetHeight - window.innerHeight;
-        var top = how.getBoundingClientRect().top + window.scrollY + span * ((+b.dataset.go - 0.5) / n);
-        window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
-      });
-    });
-    window.addEventListener('scroll', onHow, { passive: true });
-    window.addEventListener('resize', onHow);
-    onHow();
+  // How it works: all five steps are visible at once. A slow highlight walks through them so the
+  // order reads at a glance. It pauses while the pointer is on the row and is off for reduced motion.
+  var row = document.querySelector('.how-row');
+  if (row && !reduce) {
+    var steps = row.querySelectorAll('.step'), at = 0, paused = false;
+    steps[0].classList.add('on');
+    setInterval(function () {
+      if (paused || document.hidden) return;
+      steps[at].classList.remove('on'); at = (at + 1) % steps.length; steps[at].classList.add('on');
+    }, 2600);
+    row.addEventListener('pointerenter', function () { paused = true; steps.forEach(function (x) { x.classList.remove('on'); }); });
+    row.addEventListener('pointerleave', function () { paused = false; steps[at].classList.add('on'); });
   }
 
   // Statement: words brighten as it scrolls through the screen
