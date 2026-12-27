@@ -1,0 +1,252 @@
+{
+  "slug": "light-switches-for-the-brain",
+  "seasonId": "biotech-s1",
+  "dossierId": "2026-W42-brain-light",
+  "title": "Who gets to read your brain?",
+  "question": "By 2040, who will get therapies that tune the brain, and who will own the data they create?",
+  "dek": "Implants already turn brain signals into speech. Here are four ways it could go by 2040.",
+  "published": "2026-12-27",
+  "topics": [
+    "Health"
+  ],
+  "horizonYear": 2040,
+  "whyNow": "In July 2023, a UC Davis surgeon placed sensors in the brain of a man whose speech had been badly damaged by ALS. Within minutes of switching the system on, he could say what he meant. A computer read the signals of his attempted speech and spoke the words aloud, with up to 97 percent accuracy.\n\nThat was a study. In March 2026, China approved an invasive brain-computer interface for sale, Xinhua reported. In October, the scientists behind optogenetics, a way to switch nerve cells on and off with light, won the Nobel Prize.\n\nTools that read and change the brain are leaving the lab. By 2040, who will get them, and who will own the data they collect? We crossed the two forces that decide it and got four very different worlds.\n\nTwo days after the Nobel announcement, the New England Journal of Medicine published a study of an optogenetic therapy for advanced retinitis pigmentosa, an eye disease that leads to blindness. According to the University of Pittsburgh, the therapy was given safely to ten people and improved light sensitivity in seven of them. Normal sight and reading did not return.\n\nThe need is huge. The WHO says more than 3 billion people live with a neurological condition.",
+  "axes": {
+    "x": {
+      "name": "Cost and access to brain therapies",
+      "low": "Brain therapies stay rare and costly",
+      "high": "Brain therapies reach routine care",
+      "summary": "Many brain therapies are expensive, and many countries do not pay for them. Upstaza, a gene therapy given directly into the brain, is valued at about 3 million pounds per dose in the UK. Only 25 percent of WHO member states include neurological disorders in their universal health coverage packages. Whether these therapies become routine depends on prices, insurance and trained staff."
+    },
+    "y": {
+      "name": "Rules for neural data",
+      "low": "Weak rules, platforms hold the data",
+      "high": "Strong rights, patients hold the data",
+      "summary": "Brain data is starting to be treated as a special kind of personal data, but the rules are a patchwork. In the first six weeks of 2026, nine neural data bills were introduced in six US states, and Colorado, California, Montana and Connecticut already regulate neural data as its own category, says the law firm Cooley. UNESCO adopted a recommendation on the ethics of neurotechnology in November 2025. It is not legally binding."
+    }
+  },
+  "drivers": [
+    {
+      "name": "Optogenetic therapies reach patients",
+      "summary": "Optogenetics has moved from the lab into first studies in people, mostly in the eye so far. The Pittsburgh study had only ten participants.",
+      "axis": false
+    },
+    {
+      "name": "Brain-computer interfaces",
+      "summary": "Implants that read brain signals are being approved or tested in larger studies. China's Beinao No.1 system has completed 16 implantations, and hospital trials across the country are planned for 2027. A UC Davis team reports a speech implant that turns brain signals into words with up to 97 percent accuracy.",
+      "axis": false
+    },
+    {
+      "name": "Adaptive brain stimulation",
+      "summary": "In February 2025, the US FDA approved Medtronic's adaptive deep brain stimulation for Parkinson's. The maker says it adjusts stimulation to brain activity in real time.",
+      "axis": false
+    },
+    {
+      "name": "Safety of brain gene therapy",
+      "summary": "Many brain therapies, optogenetics included, need genes delivered by a virus. Kebilidi, approved in the US in 2024, lists possible side effects such as movement problems and stopped breathing or heartbeat.",
+      "axis": false
+    },
+    {
+      "name": "Rising burden of brain disease",
+      "summary": "More people live with neurological conditions, mainly because populations grow and age. Over 80 percent of the deaths and disease burden fall on low and middle income countries, according to the Global Burden of Disease analysis.",
+      "axis": false
+    },
+    {
+      "name": "Public research money",
+      "summary": "Countries fund brain research very differently. A US funding law plans a 33 percent increase for the BRAIN Initiative, according to The Transmitter.",
+      "axis": false
+    },
+    {
+      "name": "Non-invasive brain stimulation",
+      "summary": "Ultrasound and similar methods promise stimulation without surgery. A 2024 review says transcranial ultrasound can reach deep brain structures, but most uses are still in research.",
+      "axis": false
+    }
+  ],
+  "scenarios": [
+    {
+      "quadrant": "++",
+      "name": "Open Circuits",
+      "oneLiner": "Brain therapies reach ordinary clinics and patients decide who sees their neural data.",
+      "body": "At ten on a Tuesday morning in April 2040, Ines Vogel sits in a neighbourhood clinic in Leipzig with her eyes closed. She is sixty-eight and has lived with silence for eleven years. A nurse presses a switch on a tablet, and a thin pulse of blue light flickers inside her left ear.\n\nThen she hears a chair scrape. A coffee machine hisses. Somewhere outside a chaffinch sings, and Ines laughs and cries at the same time. The implant uses light-sensitive cells that were gene-edited in her inner ear one spring ago. The whole treatment cost about as much as a good bicycle, and her public insurance paid for it.\n\nBefore she leaves, the nurse shows her a screen. It lists every person and every programme that asked to read her brain data this year. There are three names. She taps two of them off. The third is her daughter, who may keep an eye on whether the settings still suit her.\n\nThe clinic is crowded and a bit scruffy. Appointments run late. Nobody here is rich, and the device follows open standards, so any clinic in Europe can service it.\n\nInes steps outside into pale April sunlight. She stops under a cherry tree and listens to the birds for ten whole minutes before she remembers to call her daughter.",
+      "startupIdeas": [
+        {
+          "id": "neuro-data-wallet",
+          "title": "Neuro-data wallet",
+          "pitch": "A secure app and key that lets patients grant, limit and revoke access to neural data request by request.",
+          "problem": "Patients cannot see or control who reads the data their implant produces.",
+          "solution": "A secure app and key that lets patients grant, limit and revoke access to neural data request by request.",
+          "targetCustomer": "Clinics and device makers who need patient consent",
+          "whyNow": "Several US states already treat neural data as a distinct category of personal data."
+        }
+      ],
+      "lockedIdeas": 1
+    },
+    {
+      "quadrant": "+-",
+      "name": "Brain Subscription",
+      "oneLiner": "Brain implants become cheap monthly plans, and the platforms keep the neural data.",
+      "body": "At 7:30 on a rainy Monday in January 2040, Jonas Reyes squeezes onto a crowded train in Manila with a coffee in one hand and his phone in the other. Under his scalp a coin-sized implant keeps the tremor in his right hand at bay. It costs him twenty-nine dollars a month, less than his phone plan.\n\nTen years ago a tremor like his meant a long wait and a surgeon's calendar. Now a clinic in a shopping mall fits the device in forty minutes. Jonas draws building plans for a living, and the lines on his screen come out steady again.\n\nThe app glows green. It adjusts his stimulation a few times an hour by reading his brain activity. It also shows a banner: Your focus score is high today. Upgrade to premium? Jonas has learned to scroll past. He knows his insurer buys anonymised summaries of that data. He knows his rates drop when he sleeps well and rise when he does not. He signed the terms, as did everyone in his office.\n\nAt lunch he meets a colleague who switched providers and lost three months of settings. They compare apps the way people once compared phones. One provider runs ads on its free tier.\n\nOn the way home Jonas notices that his hand is perfectly steady on the rail. He decides to read the terms again tonight, and falls asleep before he does.",
+      "startupIdeas": [
+        {
+          "id": "settings-passport",
+          "title": "Settings passport",
+          "pitch": "Take your implant settings with you when you switch providers.",
+          "problem": "Users lose their implant settings when they switch providers.",
+          "solution": "A neutral service that exports and imports stimulation settings between providers with the user's consent.",
+          "targetCustomer": "Implant users and clinics",
+          "whyNow": "At least one closed-loop deep brain stimulation system is FDA-approved and adapts its settings to brain signals, according to its maker."
+        }
+      ],
+      "lockedIdeas": 1
+    },
+    {
+      "quadrant": "-+",
+      "name": "Careful Clinics",
+      "oneLiner": "Brain therapies stay rare and costly, and patients keep tight control over their data.",
+      "body": "At 3:15 on a grey Thursday in November 2040, Dr Lucia Fernandes washes her hands for the third time and enters a quiet operating room in Porto. On the table lies Marta, a nine-year-old with a rare movement disorder. Her parents waited four years for this slot. The hospital performs six such brain gene therapies a year, and every one is reviewed by an ethics board that includes a patient representative.\n\nThe room smells of antiseptic and warm plastic. A fine needle, guided by a camera, will deliver a single dose of a modified virus into a small area of Marta's brain. The treatment costs more than a house, and the national health service pays for it only after a committee has weighed the case.\n\nLucia's team is small and tired. Outside, the waiting list is longer than any of them can bear to read. In rural regions there is no neurologist for hundreds of kilometres. The few devices that exist stay in hospital vaults. Marta's brain data never leaves the building, and her parents can ask for a printout at any time.\n\nTwo hours later Lucia rests her forehead against the cool tile in the corridor. She does not yet know whether it worked. In three weeks she will see Marta lift a spoon, or she will not.\n\nEvery success in this world is celebrated like a birth. Every failure is mourned the same way.",
+      "startupIdeas": [
+        {
+          "id": "rare-case-matching-network",
+          "title": "Rare-case matching network",
+          "pitch": "A platform that matches patients with centres, trials and travel support, with patient-owned records.",
+          "problem": "Families do not know which hospital offers a brain therapy or a trial slot.",
+          "solution": "A platform that matches patients with centres, trials and travel support, with patient-owned records.",
+          "targetCustomer": "Families and specialist hospitals",
+          "whyNow": "Brain gene therapies are approved first for very rare conditions."
+        }
+      ],
+      "lockedIdeas": 1
+    },
+    {
+      "quadrant": "--",
+      "name": "Gated Minds",
+      "oneLiner": "Brain therapies are a luxury product, and the companies keep the data and the keys.",
+      "body": "At 6 a.m. on a March morning in 2040, Tariq Haddad opens the glass doors of a private neuro-resort on a palm-lined island off Dubai. He has worked here for six years as a concierge and has never been through the treatment he helps others book. A full light-based vision implant costs more than he earns in thirty years.\n\nInside, guests drink green juice and wait for their appointments. Each one carries a membership card that opens a vault of personal settings. The settings belong to the company. Guests agree that their brain data may train the next generation of products, and the company decides which clinics may service the devices. Updates arrive overnight, and a rival's implant will not talk to this one.\n\nThe results are real. A retired pilot who had gone blind sees the sunrise over the water and cries at breakfast. Tariq feels glad for him and sad for his own mother, who lives in a flat in Amman and has never been offered the same help.\n\nThe public hospitals in the region run waiting lists measured in decades. Charities send volunteers with portable eye scanners, but there are few devices to follow up with.\n\nAt noon Tariq closes the booking system and steps out onto the terrace. A guest in sunglasses waves to him with a hand that no longer shakes. Tariq waves back.",
+      "startupIdeas": [
+        {
+          "id": "safe-care-navigator",
+          "title": "Safe care navigator",
+          "pitch": "An independent service that audits clinics and contracts and helps patients compare options.",
+          "problem": "Patients abroad cannot judge which neuro clinics are safe and honest about data.",
+          "solution": "An independent service that audits clinics and contracts and helps patients compare options.",
+          "targetCustomer": "Patients and families considering treatment abroad",
+          "whyNow": "Brain therapies are expensive and the rules differ by country."
+        }
+      ],
+      "lockedIdeas": 1
+    }
+  ],
+  "videos": {
+    "youtube": "https://www.youtube.com/shorts/qPBmUOiZNo8"
+  },
+  "sources": [
+    {
+      "title": "Nobel Prize in Physiology or Medicine 2026: Prize announcement",
+      "publisher": "Nobel Prize Outreach",
+      "date": "2026-10-05",
+      "url": "https://www.nobelprize.org/prizes/medicine/2026/prize-announcement/"
+    },
+    {
+      "title": "German and US scientists win 2026 Nobel Prize in medicine for method to 'reveal the brain's mysteries'",
+      "publisher": "Euronews",
+      "date": "2026-10-05",
+      "url": "https://www.euronews.com/2026/10/05/nobel-prize-2026-kicks-off-who-will-win-the-medicine-award"
+    },
+    {
+      "title": "Optogenetic Therapy Safe, Shows Signs of Vision Restoration in Patients With Advanced Retinitis Pigmentosa, According to Pitt Study",
+      "publisher": "UPMC / University of Pittsburgh",
+      "date": "2026-10-07",
+      "url": "https://www.upmc.com/media/news/100726-upmc-optogenetic-therapy"
+    },
+    {
+      "title": "Else Kröner Fresenius Center for Optogenetic Therapies: Notifications",
+      "publisher": "Universitätsmedizin Göttingen (EKFZ)",
+      "date": "2026-10",
+      "url": "https://ekfz.uni-goettingen.de/en/?p=6450"
+    },
+    {
+      "title": "11 million lives lost each year: urgent action needed on neurological care",
+      "publisher": "World Health Organization",
+      "date": "2025-10-14",
+      "url": "https://www.who.int/news/item/14-10-2025-11-million-lives-lost-each-year-urgent-action-needed-on-neurological-care"
+    },
+    {
+      "title": "Global health burden of neurological conditions is much greater than previously understood, study reveals",
+      "publisher": "News-Medical, on the Lancet Neurology GBD 2021 study",
+      "date": "2024-03-18",
+      "url": "https://www.news-medical.net/news/20240318/Global-health-burden-of-neurological-conditions-is-much-greater-than-previously-understood-study-reveals.aspx"
+    },
+    {
+      "title": "China grants world's first market approval for invasive BCI product",
+      "publisher": "Xinhua via Macau Business",
+      "date": "2026-03-15",
+      "url": "https://macaubusiness.com/china-grants-worlds-first-market-approval-for-invasive-bci-product/"
+    },
+    {
+      "title": "China's Beinao No.1 BCI System Completes 16 Implantations, Nationwide Hospital Trials Planned for 2027",
+      "publisher": "Chinese Academy of Sciences, Academic Divisions",
+      "date": "2026-07-06",
+      "url": "https://english.casad.cas.cn/newsroom/ma/202607/t20260706_1176268.html"
+    },
+    {
+      "title": "Brain-computer interface study wins 2025 Top Ten Clinical Research Achievement Award",
+      "publisher": "UC Davis Health",
+      "date": "2025-02",
+      "url": "https://health.ucdavis.edu/nursing/news/headlines/brain-computer-interface-study-wins-2025-top-ten-clinical-research-achievement-award-/2025/02"
+    },
+    {
+      "title": "Medtronic earns US FDA approval of “world's first” adaptive DBS system for Parkinson's",
+      "publisher": "NeuroNews International",
+      "date": "2025-02-25",
+      "url": "https://neuronewsinternational.com/medtronic-earns-us-fda-approval-of-worlds-first-adaptive-dbs-system-for-parkinsons/"
+    },
+    {
+      "title": "Adaptive Deep Brain Stimulation Technology Receives FDA Approval for Parkinson Disease",
+      "publisher": "AJMC",
+      "date": "2025-02-26",
+      "url": "https://ajmc.com/view/adaptive-deep-brain-stimulation-technology-receives-fda-approval-for-parkinson-disease"
+    },
+    {
+      "title": "First brain-administered AAV gene therapy approved for rare genetic disease",
+      "publisher": "BioXconomy",
+      "date": "2024-11",
+      "url": "https://www.bioxconomy.com/modalities/first-brain-administered-aav-gene-therapy-approved-for-rare-genetic-disease"
+    },
+    {
+      "title": "FDA Approves Gene Therapy to Treat AADC Deficiency",
+      "publisher": "AJMC",
+      "date": "2024-11-14",
+      "url": "https://ajmc.com/view/fda-approves-gene-therapy-to-treat-aadc-deficiency"
+    },
+    {
+      "title": "FDA Wants Elevidys Off the Market. Sarepta Said No.",
+      "publisher": "Managed Healthcare Executive",
+      "date": "2025-07-19",
+      "url": "https://www.managedhealthcareexecutive.com/view/fda-wants-elevidys-off-the-market-sarepta-said-no-"
+    },
+    {
+      "title": "Your Brain, Their Rules: The Growing Patchwork of Neural Data Regulation",
+      "publisher": "Cooley LLP",
+      "date": "2026-02-23",
+      "url": "https://www.cooley.com/news/insight/2026/2026-02-23-your-brain-their-rules-the-growing-patchwork-of-neural-data-regulation"
+    },
+    {
+      "title": "UNESCO Adopts First Global Framework on Neurotechnology Ethics",
+      "publisher": "Covington Global Policy Watch",
+      "date": "2026-01-12",
+      "url": "https://www.globalpolicywatch.com/2026/01/unesco-adopts-first-global-framework-on-neurotechnology-ethics/"
+    },
+    {
+      "title": "Neuroscience, BRAIN Initiative gain budget in 'bad' NIH funding bill",
+      "publisher": "The Transmitter",
+      "date": "2026-01-22",
+      "url": "https://www.thetransmitter.org/funding/neuroscience-brain-initiative-gain-budget-in-bad-nih-funding-bill/"
+    },
+    {
+      "title": "Current state of clinical ultrasound neuromodulation",
+      "publisher": "Frontiers in Neuroscience / PMC",
+      "date": "2024-07",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11219564/"
+    }
+  ]
+}
