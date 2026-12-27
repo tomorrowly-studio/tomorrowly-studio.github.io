@@ -10,55 +10,55 @@
     "Health"
   ],
   "horizonYear": 2040,
-  "whyNow": "In July 2023, a UC Davis surgeon placed sensors in the brain of a man whose speech had been badly damaged by ALS. Within minutes of switching the system on, he could say what he meant. A computer read the signals of his attempted speech and spoke the words aloud, with up to 97 percent accuracy.\n\nThat was a study. In March 2026, China approved an invasive brain-computer interface for sale, Xinhua reported. In October, the scientists behind optogenetics, a way to switch nerve cells on and off with light, won the Nobel Prize.\n\nTools that read and change the brain are leaving the lab. By 2040, who will get them, and who will own the data they collect? We crossed the two forces that decide it and got four very different worlds.\n\nTwo days after the Nobel announcement, the New England Journal of Medicine published a study of an optogenetic therapy for advanced retinitis pigmentosa, an eye disease that leads to blindness. According to the University of Pittsburgh, the therapy was given safely to ten people and improved light sensitivity in seven of them. Normal sight and reading did not return.\n\nThe need is huge. The WHO says more than 3 billion people live with a neurological condition.",
+  "whyNow": "In July 2023, a UC Davis neurosurgeon implanted sensors in the brain of a man whose speech had been badly damaged by ALS. Within minutes of switching the system on, he could communicate what he meant. A computer turned the signals of his attempted speech into words and spoke them aloud, with up to 97 percent accuracy [s9].\n\nThat was a study. In March 2026, China approved an implanted brain-computer interface for the market, Xinhua reported [s7]. In October, the scientists behind optogenetics won the Nobel Prize in Physiology or Medicine. Their method makes it possible to switch nerve cells on and off with light [s1] [s2].\n\nTools that read and change the brain are leaving the lab. By 2040, who will get them, and who will own the data they collect? We crossed the two forces that decide it and got four very different worlds.\n\nTwo days after the Nobel announcement, the New England Journal of Medicine published a study of an optogenetic therapy for advanced retinitis pigmentosa, an eye disease that leads to blindness. According to the University of Pittsburgh, ten people received the treatment, which proved safe, and seven of them had improved light sensitivity. They wore special goggles with a built-in camera. Normal vision and the ability to read did not return [s3].\n\nThe need is huge. The WHO says neurological conditions affect more than 3 billion people [s5].",
   "axes": {
     "x": {
       "name": "Cost and access to brain therapies",
       "low": "Brain therapies stay rare and costly",
       "high": "Brain therapies reach routine care",
-      "summary": "Many brain therapies are expensive, and many countries do not pay for them. Upstaza, a gene therapy given directly into the brain, is valued at about 3 million pounds per dose in the UK. Only 25 percent of WHO member states include neurological disorders in their universal health coverage packages. Whether these therapies become routine depends on prices, insurance and trained staff."
+      "summary": "Many brain therapies are expensive, and many countries do not pay for them. Upstaza, a gene therapy given directly into the brain, is valued at about 3 million pounds per dose in the UK [s11]. Only 25 percent of WHO member states include neurological disorders in their universal health coverage packages [s5]. Whether these therapies become routine depends on prices, insurance and trained staff."
     },
     "y": {
       "name": "Rules for neural data",
       "low": "Weak rules, platforms hold the data",
       "high": "Strong rights, patients hold the data",
-      "summary": "Brain data is starting to be treated as a special kind of personal data, but the rules are a patchwork. In the first six weeks of 2026, nine neural data bills were introduced in six US states, and Colorado, California, Montana and Connecticut already regulate neural data as its own category, says the law firm Cooley. UNESCO adopted a recommendation on the ethics of neurotechnology in November 2025. It is not legally binding."
+      "summary": "Brain data is starting to be treated as a special kind of personal data, but the rules are a patchwork. In the first weeks of 2026, nine bills on neural data were introduced across six US states, and Colorado, California, Montana and Connecticut already regulate neural data as its own category, says the law firm Cooley [s13]. UNESCO adopted a recommendation on the ethics of neurotechnology in November 2025. It is not legally binding [s14]."
     }
   },
   "drivers": [
     {
       "name": "Optogenetic therapies reach patients",
-      "summary": "Optogenetics has moved from the lab into first studies in people, mostly in the eye so far. The Pittsburgh study had only ten participants.",
+      "summary": "Optogenetics has moved from the lab into first studies in people, so far in the eye. The Pittsburgh study had only ten participants [s3]. In Göttingen, researchers are developing cochlear implants that use light. In animal models they produced more precise nerve signals than electrical implants [s4].",
       "axis": false
     },
     {
       "name": "Brain-computer interfaces",
-      "summary": "Implants that read brain signals are being approved or tested in larger studies. China's Beinao No.1 system has completed 16 implantations, and hospital trials across the country are planned for 2027. A UC Davis team reports a speech implant that turns brain signals into words with up to 97 percent accuracy.",
+      "summary": "Implants that read brain signals are being approved or tested in more people. China's Beinao No.1 system has completed 16 implantations and is expected to be piloted in hospitals across the country in 2027 [s8]. A UC Davis team reports a speech implant that turns brain signals into words with up to 97 percent accuracy [s9].",
       "axis": false
     },
     {
       "name": "Adaptive brain stimulation",
-      "summary": "In February 2025, the US FDA approved Medtronic's adaptive deep brain stimulation for Parkinson's. The maker says it adjusts stimulation to brain activity in real time.",
+      "summary": "In February 2025, the US FDA approved Medtronic's adaptive deep brain stimulation for Parkinson's disease. It adjusts stimulation automatically to the patient's needs [s10].",
       "axis": false
     },
     {
       "name": "Safety of brain gene therapy",
-      "summary": "Many brain therapies, optogenetics included, need genes delivered by a virus. Kebilidi, approved in the US in 2024, lists possible side effects such as movement problems and stopped breathing or heartbeat.",
+      "summary": "Many brain therapies, optogenetics included, need genes delivered into nerve cells. Kebilidi, approved in the US in November 2024 for the rare disease AADC deficiency, is given by surgery into the brain [s11]. In its studies, respiratory and cardiac arrest were reported within 24 hours of the procedure, and dyskinesia after surgery [s12].",
       "axis": false
     },
     {
       "name": "Rising burden of brain disease",
-      "summary": "More people live with neurological conditions, mainly because populations grow and age. Over 80 percent of the deaths and disease burden fall on low and middle income countries, according to the Global Burden of Disease analysis.",
+      "summary": "More people live with neurological conditions, in large part because populations grow and age. Over 80 percent of neurological deaths and health loss fall on low and middle income countries, according to the Global Burden of Disease analysis in The Lancet Neurology [s6].",
       "axis": false
     },
     {
       "name": "Public research money",
-      "summary": "Countries fund brain research very differently. A US funding law plans a 33 percent increase for the BRAIN Initiative, according to The Transmitter.",
+      "summary": "Countries fund brain research very differently. The US spending law for 2026, signed in February, includes a 33 percent increase for the BRAIN Initiative, according to The Transmitter [s15].",
       "axis": false
     },
     {
       "name": "Non-invasive brain stimulation",
-      "summary": "Ultrasound and similar methods promise stimulation without surgery. A 2024 review says transcranial ultrasound can reach deep brain structures, but most uses are still in research.",
+      "summary": "Ultrasound promises stimulation without surgery. A 2024 overview in Frontiers in Neuroscience says transcranial ultrasound can reach deep brain structures, but the evidence comes mainly from small, uncontrolled feasibility studies [s16].",
       "axis": false
     }
   ],
@@ -76,7 +76,7 @@
           "problem": "Patients cannot see or control who reads the data their implant produces.",
           "solution": "A secure app and key that lets patients grant, limit and revoke access to neural data request by request.",
           "targetCustomer": "Clinics and device makers who need patient consent",
-          "whyNow": "Several US states already treat neural data as a distinct category of personal data."
+          "whyNow": "Several US states already treat neural data as its own category of personal data [s13]."
         }
       ],
       "lockedIdeas": 1
@@ -94,7 +94,7 @@
           "problem": "Users lose their implant settings when they switch providers.",
           "solution": "A neutral service that exports and imports stimulation settings between providers with the user's consent.",
           "targetCustomer": "Implant users and clinics",
-          "whyNow": "At least one closed-loop deep brain stimulation system is FDA-approved and adapts its settings to brain signals, according to its maker."
+          "whyNow": "An adaptive deep brain stimulation system that adjusts itself to the patient is already FDA-approved [s10]."
         }
       ],
       "lockedIdeas": 1
@@ -112,7 +112,7 @@
           "problem": "Families do not know which hospital offers a brain therapy or a trial slot.",
           "solution": "A platform that matches patients with centres, trials and travel support, with patient-owned records.",
           "targetCustomer": "Families and specialist hospitals",
-          "whyNow": "Brain gene therapies are approved first for very rare conditions."
+          "whyNow": "The first gene therapy given directly into the brain was approved for a disease with about 120 known patients worldwide [s11]."
         }
       ],
       "lockedIdeas": 1
@@ -141,112 +141,148 @@
   },
   "sources": [
     {
-      "title": "Nobel Prize in Physiology or Medicine 2026: Prize announcement",
-      "publisher": "Nobel Prize Outreach",
+      "id": "s1",
+      "title": "Nobel medicine prize honours US and German scientists for optogenetics work",
+      "publisher": "Al Jazeera (with AFP and Reuters)",
       "date": "2026-10-05",
-      "url": "https://www.nobelprize.org/prizes/medicine/2026/prize-announcement/"
+      "url": "https://www.aljazeera.com/amp/news/2026/10/5/nobel-medicine-prize-honours-us-and-german-scientists-for-optogenetics-work",
+      "quote": "makes it possible to switch on, or off, the activity of individual nerve cells in a living brain",
+      "checked": "2026-12-27"
     },
     {
-      "title": "German and US scientists win 2026 Nobel Prize in medicine for method to 'reveal the brain's mysteries'",
+      "id": "s2",
+      "title": "German and US scientists win 2026 Nobel Prize in medicine",
       "publisher": "Euronews",
       "date": "2026-10-05",
-      "url": "https://www.euronews.com/2026/10/05/nobel-prize-2026-kicks-off-who-will-win-the-medicine-award"
+      "url": "https://www.euronews.com/2026/10/05/nobel-prize-2026-kicks-off-who-will-win-the-medicine-award",
+      "quote": "German scientists Georg Nagel, Peter Hegemann and US scientist Karl Deisseroth won the Prize",
+      "checked": "2026-12-27"
     },
     {
-      "title": "Optogenetic Therapy Safe, Shows Signs of Vision Restoration in Patients With Advanced Retinitis Pigmentosa, According to Pitt Study",
+      "id": "s3",
+      "title": "Optogenetic Therapy Safe, Shows Signs of Vision Restoration in Patients With Advanced Retinitis Pigmentosa",
       "publisher": "UPMC / University of Pittsburgh",
       "date": "2026-10-07",
-      "url": "https://www.upmc.com/media/news/100726-upmc-optogenetic-therapy"
+      "url": "https://www.upmc.com/media/news/100726-upmc-optogenetic-therapy",
+      "quote": "seven of the 10 participants had improved light sensitivity",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s4",
       "title": "Else Kröner Fresenius Center for Optogenetic Therapies: Notifications",
       "publisher": "Universitätsmedizin Göttingen (EKFZ)",
-      "date": "2026-10",
-      "url": "https://ekfz.uni-goettingen.de/en/?p=6450"
+      "date": "2026-12",
+      "url": "https://ekfz.uni-goettingen.de/en/?p=6450",
+      "quote": "optical cochlear implants generate more precise neural signals than electrical models",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s5",
       "title": "11 million lives lost each year: urgent action needed on neurological care",
       "publisher": "World Health Organization",
       "date": "2025-10-14",
-      "url": "https://www.who.int/news/item/14-10-2025-11-million-lives-lost-each-year-urgent-action-needed-on-neurological-care"
+      "url": "https://www.who.int/news/item/14-10-2025-11-million-lives-lost-each-year-urgent-action-needed-on-neurological-care",
+      "quote": "neurological conditions now affect more than 40% of the global population ... over 3 billion people",
+      "checked": "2026-12-27"
     },
     {
-      "title": "Global health burden of neurological conditions is much greater than previously understood, study reveals",
-      "publisher": "News-Medical, on the Lancet Neurology GBD 2021 study",
+      "id": "s6",
+      "title": "Global health burden of neurological conditions is much greater than previously understood (on the Lancet Neurology GBD 2021 study)",
+      "publisher": "News-Medical",
       "date": "2024-03-18",
-      "url": "https://www.news-medical.net/news/20240318/Global-health-burden-of-neurological-conditions-is-much-greater-than-previously-understood-study-reveals.aspx"
+      "url": "https://www.news-medical.net/news/20240318/Global-health-burden-of-neurological-conditions-is-much-greater-than-previously-understood-study-reveals.aspx",
+      "quote": "Over 80% of neurological deaths and health loss occur in low- and middle-income countries (LMICs)",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s7",
       "title": "China grants world's first market approval for invasive BCI product",
-      "publisher": "Xinhua via Macau Business",
-      "date": "2026-03-15",
-      "url": "https://macaubusiness.com/china-grants-worlds-first-market-approval-for-invasive-bci-product/"
+      "publisher": "Xinhua via People's Daily Online",
+      "date": "2026-03-14",
+      "url": "https://en.people.cn/n3/2026/0314/c90000-20436044.html",
+      "quote": "has recently approved the registration application for an Implantable Brain Computer Interface (BCI)",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s8",
       "title": "China's Beinao No.1 BCI System Completes 16 Implantations, Nationwide Hospital Trials Planned for 2027",
       "publisher": "Chinese Academy of Sciences, Academic Divisions",
       "date": "2026-07-06",
-      "url": "https://english.casad.cas.cn/newsroom/ma/202607/t20260706_1176268.html"
+      "url": "https://english.casad.cas.cn/newsroom/ma/202607/t20260706_1176268.html",
+      "quote": "has completed 16 implantations and is expected to be piloted in qualified Grade-A tertiary hospitals nationwide in 2027",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s9",
       "title": "Brain-computer interface study wins 2025 Top Ten Clinical Research Achievement Award",
       "publisher": "UC Davis Health",
-      "date": "2025-02",
-      "url": "https://health.ucdavis.edu/nursing/news/headlines/brain-computer-interface-study-wins-2025-top-ten-clinical-research-achievement-award-/2025/02"
+      "date": "2025-02-11",
+      "url": "https://health.ucdavis.edu/nursing/news/headlines/brain-computer-interface-study-wins-2025-top-ten-clinical-research-achievement-award-/2025/02",
+      "quote": "The man was able to communicate his intended speech within minutes of activating the system.",
+      "checked": "2026-12-27"
     },
     {
-      "title": "Medtronic earns US FDA approval of “world's first” adaptive DBS system for Parkinson's",
-      "publisher": "NeuroNews International",
-      "date": "2025-02-25",
-      "url": "https://neuronewsinternational.com/medtronic-earns-us-fda-approval-of-worlds-first-adaptive-dbs-system-for-parkinsons/"
-    },
-    {
+      "id": "s10",
       "title": "Adaptive Deep Brain Stimulation Technology Receives FDA Approval for Parkinson Disease",
       "publisher": "AJMC",
       "date": "2025-02-26",
-      "url": "https://ajmc.com/view/adaptive-deep-brain-stimulation-technology-receives-fda-approval-for-parkinson-disease"
+      "url": "https://ajmc.com/view/adaptive-deep-brain-stimulation-technology-receives-fda-approval-for-parkinson-disease",
+      "quote": "The FDA approved adaptive deep brain stimulation (aDBS) and electrode identifier technology, called BrainSense Adaptive, for people living with Parkinson disease.",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s11",
       "title": "First brain-administered AAV gene therapy approved for rare genetic disease",
       "publisher": "BioXconomy",
-      "date": "2024-11",
-      "url": "https://www.bioxconomy.com/modalities/first-brain-administered-aav-gene-therapy-approved-for-rare-genetic-disease"
+      "date": "2025-03-04",
+      "url": "https://www.bioxconomy.com/modalities/first-brain-administered-aav-gene-therapy-approved-for-rare-genetic-disease",
+      "quote": "Upstaza is valued at £3 million for a single dose in the UK.",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s12",
       "title": "FDA Approves Gene Therapy to Treat AADC Deficiency",
       "publisher": "AJMC",
       "date": "2024-11-14",
-      "url": "https://ajmc.com/view/fda-approves-gene-therapy-to-treat-aadc-deficiency"
+      "url": "https://ajmc.com/view/fda-approves-gene-therapy-to-treat-aadc-deficiency",
+      "quote": "Respiratory and cardiac arrest were both reported within 24 hours of the procedure.",
+      "checked": "2026-12-27"
     },
     {
-      "title": "FDA Wants Elevidys Off the Market. Sarepta Said No.",
-      "publisher": "Managed Healthcare Executive",
-      "date": "2025-07-19",
-      "url": "https://www.managedhealthcareexecutive.com/view/fda-wants-elevidys-off-the-market-sarepta-said-no-"
-    },
-    {
+      "id": "s13",
       "title": "Your Brain, Their Rules: The Growing Patchwork of Neural Data Regulation",
       "publisher": "Cooley LLP",
-      "date": "2026-02-23",
-      "url": "https://www.cooley.com/news/insight/2026/2026-02-23-your-brain-their-rules-the-growing-patchwork-of-neural-data-regulation"
+      "date": "2026-02-24",
+      "url": "https://www.cooley.com/news/insight/2026/2026-02-23-your-brain-their-rules-the-growing-patchwork-of-neural-data-regulation",
+      "quote": "nine bills that would regulate neural data to varying degrees have been introduced across six US states",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s14",
       "title": "UNESCO Adopts First Global Framework on Neurotechnology Ethics",
-      "publisher": "Covington Global Policy Watch",
+      "publisher": "Covington & Burling, Global Policy Watch",
       "date": "2026-01-12",
-      "url": "https://www.globalpolicywatch.com/2026/01/unesco-adopts-first-global-framework-on-neurotechnology-ethics/"
+      "url": "https://www.globalpolicywatch.com/2026/01/unesco-adopts-first-global-framework-on-neurotechnology-ethics/",
+      "quote": "While not legally-binding, the Recommendation states",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s15",
       "title": "Neuroscience, BRAIN Initiative gain budget in 'bad' NIH funding bill",
       "publisher": "The Transmitter",
       "date": "2026-01-22",
-      "url": "https://www.thetransmitter.org/funding/neuroscience-brain-initiative-gain-budget-in-bad-nih-funding-bill/"
+      "url": "https://www.thetransmitter.org/funding/neuroscience-brain-initiative-gain-budget-in-bad-nih-funding-bill/",
+      "quote": "The final 2026 spending plan includes ... a 33 percent boost to the BRAIN Initiative.",
+      "checked": "2026-12-27"
     },
     {
+      "id": "s16",
       "title": "Current state of clinical ultrasound neuromodulation",
-      "publisher": "Frontiers in Neuroscience / PMC",
-      "date": "2024-07",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11219564/"
+      "publisher": "Frontiers in Neuroscience (PMC)",
+      "date": "2024-06-19",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11219564/",
+      "quote": "transcranial ultrasound (TUS) offers highly focal stimulation not only on the cortical surface but also in deep brain structures",
+      "checked": "2026-12-27"
     }
   ]
 }
