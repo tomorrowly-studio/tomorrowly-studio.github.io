@@ -4,61 +4,62 @@
   "dossierId": "2026-W42-brain-light",
   "title": "Who gets to read your brain?",
   "question": "By 2040, who will get therapies that tune the brain, and who will own the data they create?",
-  "dek": "Implants already turn brain signals into speech. Here are four ways it could go by 2040.",
+  "dek": "A brain implant has already helped a man with ALS speak through a computer. Here are four ways it could go by 2040.",
   "published": "2026-12-27",
   "topics": [
     "Health"
   ],
   "horizonYear": 2040,
-  "whyNow": "In July 2023, a UC Davis neurosurgeon implanted sensors in the brain of a man whose speech had been badly damaged by ALS. Within minutes of switching the system on, he could communicate what he meant. A computer turned the signals of his attempted speech into words and spoke them aloud, with up to 97 percent accuracy [s9].\n\nThat was a study. In March 2026, China approved an implanted brain-computer interface for the market, Xinhua reported [s7]. In October, the scientists behind optogenetics won the Nobel Prize in Physiology or Medicine. Their method makes it possible to switch nerve cells on and off with light [s1] [s2].\n\nTools that read and change the brain are leaving the lab. By 2040, who will get them, and who will own the data they collect? We crossed the two forces that decide it and got four very different worlds.\n\nTwo days after the Nobel announcement, the New England Journal of Medicine published a study of an optogenetic therapy for advanced retinitis pigmentosa, an eye disease that leads to blindness. According to the University of Pittsburgh, ten people received the treatment, which proved safe, and seven of them had improved light sensitivity. They wore special goggles with a built-in camera. Normal vision and the ability to read did not return [s3].\n\nThe need is huge. The WHO says neurological conditions affect more than 3 billion people [s5].",
+  "lede": "In July 2023, a neurosurgeon at UC Davis placed sensors in the brain of a man whose speech had been severely damaged by ALS. Within minutes of switching the system on, he could get across what he wanted to say. A computer read his brain signals as he tried to speak, turned them into text and spoke the words aloud. The system reached up to 97 percent accuracy [s9].\n\nOther people got a little light back. In a study published in October 2026, ten legally blind people received one injection into the eye. It carried a gene that makes cells in the retina produce a light-sensing protein. After treatment, seven of the ten became better at sensing light. With special goggles and a built-in camera, some could locate objects and reach for them. Normal vision and the ability to read did not return [s3].\n\nThe WHO says more than 3 billion people live with a neurological condition [s5]. Tools that read and change the nervous system are starting to leave the lab. By 2040, who will get them, and who will own the data they create?",
+  "whyNow": "In October 2026, three scientists won the Nobel Prize in Physiology or Medicine for optogenetics [s2]. Their method makes it possible to switch single nerve cells in a living brain on or off [s1]. Two days later the University of Pittsburgh reported the results of its eye study. It was a small, early-stage trial, and the team also found evidence that the signals reached the visual cortex [s3].\n\nRegulators are moving too. In March 2026, Xinhua reported that China had approved an implant that lets people with paralysed hands control a glove with their brain signals. It called this the first market launch of an invasive brain-computer interface anywhere in the world [s7]. In the US, a gene therapy that goes directly into the brain has been approved since November 2024 [s12].\n\nLawmakers have started to ask who controls the signals. In the first six weeks of 2026 alone, nine bills on neural data were introduced across six US states [s13]. We crossed the two forces we think will decide the outcome, access and data rights, and got four very different worlds.",
   "axes": {
     "x": {
       "name": "Cost and access to brain therapies",
       "low": "Brain therapies stay rare and costly",
       "high": "Brain therapies reach routine care",
-      "summary": "Many brain therapies are expensive, and many countries do not pay for them. Upstaza, a gene therapy given directly into the brain, is valued at about 3 million pounds per dose in the UK [s11]. Only 25 percent of WHO member states include neurological disorders in their universal health coverage packages [s5]. Whether these therapies become routine depends on prices, insurance and trained staff."
+      "summary": "Gene therapies can cost millions of dollars [s11]. One example is Upstaza (eladocagene exuparvovec), which is infused into the brain [s21]. In England, the list price for a 0.5 ml solution is 3,010,451 pounds before VAT. The health service gets a confidential discount [s19]. Coverage is thin elsewhere. Only 25 percent of WHO member states include neurological disorders in their universal health coverage packages [s5]. Whether these therapies become routine will depend on prices, insurance and trained staff."
     },
     "y": {
       "name": "Rules for neural data",
       "low": "Weak rules, platforms hold the data",
       "high": "Strong rights, patients hold the data",
-      "summary": "Brain data is starting to be treated as a special kind of personal data, but the rules are a patchwork. In the first weeks of 2026, nine bills on neural data were introduced across six US states, and Colorado, California, Montana and Connecticut already regulate neural data as its own category, says the law firm Cooley [s13]. UNESCO adopted a recommendation on the ethics of neurotechnology in November 2025. It is not legally binding [s14]."
+      "summary": "The rules for brain data are a patchwork. Colorado, California, Montana and Connecticut already regulate neural data as a distinct category of personal information, says the law firm Cooley [s13]. UNESCO adopted a recommendation on the ethics of neurotechnology in November 2025, but it is not legally binding [s14]. On the market side, a 2024 review by the Neurorights Foundation looked at 30 consumer neurotechnology companies. It says 29 appear to have access to users' neural data without meaningful limits [s22]."
     }
   },
   "drivers": [
     {
       "name": "Optogenetic therapies reach patients",
-      "summary": "Optogenetics has moved from the lab into first studies in people, so far in the eye. The Pittsburgh study had only ten participants [s3]. In Göttingen, researchers are developing cochlear implants that use light. In animal models they produced more precise nerve signals than electrical implants [s4].",
+      "summary": "Optogenetics has moved from the lab into first studies in people. The Pittsburgh eye study had only ten participants [s3]. Hearing could follow. Researchers led by the University Medical Center Göttingen showed in animal models that cochlear implants using light produce more distinct nerve signals than electrical ones [s4].",
       "axis": false
     },
     {
       "name": "Brain-computer interfaces",
-      "summary": "Implants that read brain signals are being approved or tested in more people. China's Beinao No.1 system has completed 16 implantations and is expected to be piloted in hospitals across the country in 2027 [s8]. A UC Davis team reports a speech implant that turns brain signals into words with up to 97 percent accuracy [s9].",
+      "summary": "Implants that read brain signals are being approved or tested in more people. China's Beinao No.1 system had completed 16 implantations by July 2026 and is expected to be piloted in hospitals across the country in 2027 [s8]. The UC Davis speech implant is part of a clinical trial that was still enrolling participants in February 2025 [s9].",
       "axis": false
     },
     {
       "name": "Adaptive brain stimulation",
-      "summary": "In February 2025, the US FDA approved Medtronic's adaptive deep brain stimulation for Parkinson's disease. It adjusts stimulation automatically to the patient's needs [s10].",
+      "summary": "In February 2025, Medtronic announced US approval of its adaptive deep brain stimulation for Parkinson's disease. It adjusts the stimulation automatically to the patient's needs [s10].",
       "axis": false
     },
     {
       "name": "Safety of brain gene therapy",
-      "summary": "Many brain therapies, optogenetics included, need genes delivered into nerve cells. Kebilidi, approved in the US in November 2024 for the rare disease AADC deficiency, is given by surgery into the brain [s11]. In its studies, respiratory and cardiac arrest were reported within 24 hours of the procedure, and dyskinesia after surgery [s12].",
+      "summary": "Optogenetics needs a gene delivered into the target cells [s3], and so does Kebilidi, the brain gene therapy for AADC deficiency. Surgery carries risks. Respiratory and cardiac arrest were reported within 24 hours of the Kebilidi procedure, and dyskinesia, meaning involuntary movements, was the most common side effect [s12].",
       "axis": false
     },
     {
       "name": "Rising burden of brain disease",
-      "summary": "More people live with neurological conditions, in large part because populations grow and age. Over 80 percent of neurological deaths and health loss fall on low and middle income countries, according to the Global Burden of Disease analysis in The Lancet Neurology [s6].",
+      "summary": "The number of people living with neurological conditions has risen substantially over the past 30 years. The reasons are growing and ageing populations and more exposure to risk factors. Over 80 percent of neurological deaths and health loss occur in low and middle income countries, according to the Global Burden of Disease study in The Lancet Neurology [s6].",
       "axis": false
     },
     {
       "name": "Public research money",
-      "summary": "Countries fund brain research very differently. The US spending law for 2026, signed in February, includes a 33 percent increase for the BRAIN Initiative, according to The Transmitter [s15].",
+      "summary": "Public budgets decide how fast the science moves. The US spending law for 2026, signed in February, includes a 33 percent boost for the BRAIN Initiative. The way the money is spread over several years could still limit the number of grants, according to The Transmitter [s15].",
       "axis": false
     },
     {
       "name": "Non-invasive brain stimulation",
-      "summary": "Ultrasound promises stimulation without surgery. A 2024 overview in Frontiers in Neuroscience says transcranial ultrasound can reach deep brain structures, but the evidence comes mainly from small, uncontrolled feasibility studies [s16].",
+      "summary": "Ultrasound could stimulate the brain without surgery. A 2024 overview in Frontiers in Neuroscience says it can reach deep brain structures, but most of the available studies are small pilot or feasibility trials without a control group [s16].",
       "axis": false
     }
   ],
@@ -67,73 +68,229 @@
       "quadrant": "++",
       "name": "Open Circuits",
       "oneLiner": "Brain therapies reach ordinary clinics and patients decide who sees their neural data.",
-      "body": "At ten on a Tuesday morning in April 2040, Ines Vogel sits in a neighbourhood clinic in Leipzig with her eyes closed. She is sixty-eight and has lived with silence for eleven years. A nurse presses a switch on a tablet, and a thin pulse of blue light flickers inside her left ear.\n\nThen she hears a chair scrape. A coffee machine hisses. Somewhere outside a chaffinch sings, and Ines laughs and cries at the same time. The implant uses light-sensitive cells that were gene-edited in her inner ear one spring ago. The whole treatment cost about as much as a good bicycle, and her public insurance paid for it.\n\nBefore she leaves, the nurse shows her a screen. It lists every person and every programme that asked to read her brain data this year. There are three names. She taps two of them off. The third is her daughter, who may keep an eye on whether the settings still suit her.\n\nThe clinic is crowded and a bit scruffy. Appointments run late. Nobody here is rich, and the device follows open standards, so any clinic in Europe can service it.\n\nInes steps outside into pale April sunlight. She stops under a cherry tree and listens to the birds for ten whole minutes before she remembers to call her daughter.",
+      "body": "It is 2040, and in this future your grandmother is sitting in the clinic around her corner. She lost her sight eleven years ago. Last month she got an injection in her eye. Today a nurse hands her a pair of glasses with a small camera and switches them on. First there is a blur of light. Then a shape. Then your face. She starts to laugh.\n\nThe idea behind her glasses already exists. In the Pittsburgh study, a gene delivered by one injection made surviving cells in the retina sensitive to light. Goggles with a camera then projected light patterns onto them. Some participants got better at noticing an object, locating it and reaching for it. Reading and normal vision stayed out of reach [s3]. Seeing a face is the leap this scenario makes. It assumes fourteen more years of better proteins, better glasses and larger trials.\n\nThe first force explains why she is in a clinic around the corner. In this future, brain and nerve therapies became standard care. Volumes grew, prices fell, and insurers began to pay for them like any other routine treatment. Nurses learned to fit the glasses. The waiting room is crowded and appointments run late, because everybody comes here.\n\nThe second force decides what happens to her data. Her glasses record everything she sees and how her eye responds. In this world, that record belongs to her. Three names ask to see it. One is an insurer, one is an advertising company and one is you. She taps no twice. By law, that settles it. Then she lets you in, so that you can help her with the settings.\n\nThat law has roots in our present. At least four US states already regulate neural data as a distinct category of personal information [s13]. In 2023, Chile's Supreme Court ordered a neurotechnology company to delete the brain data of one user [s26]. In this scenario, such rules spread until saying no became as simple as tapping a screen.\n\nThe two forces also help each other here. People agree to treatment more easily when they know that nobody can sell what the device records.\n\nThe gap in this world is outside the clinic. In countries where insurance does not pay, people like your grandmother still go without. The rights are written down there too, but a right to your data means little if you never get the device that creates it. And at home, a new question lands on the kitchen table. Who would you let see what your eyes see?",
       "startupIdeas": [
         {
           "id": "neuro-data-wallet",
           "title": "Neuro-data wallet",
           "pitch": "A secure app and key that lets patients grant, limit and revoke access to neural data request by request.",
-          "problem": "Patients cannot see or control who reads the data their implant produces.",
+          "problem": "In this future, implants and smart glasses produce neural data all day, and patients need one place to see and control who reads it.",
           "solution": "A secure app and key that lets patients grant, limit and revoke access to neural data request by request.",
           "targetCustomer": "Clinics and device makers who need patient consent",
-          "whyNow": "Several US states already treat neural data as its own category of personal data [s13]."
+          "whyNow": "At least four US states already regulate neural data as a distinct category of personal information [s13]."
         }
       ],
-      "lockedIdeas": 1
+      "lockedIdeas": 1,
+      "whatsDifferent": [
+        "Treatment happens in ordinary clinics, and insurers pay for it like for any routine procedure.",
+        "Every request for neural data goes to the patient, who can refuse it with one tap.",
+        "Families help with settings, because the patient can invite them in.",
+        "The divide runs between countries whose insurance pays and countries whose insurance does not."
+      ],
+      "path": [
+        {
+          "year": "2027",
+          "event": "China plans to pilot its Beinao No.1 brain implant in qualified hospitals nationwide [s8]. In this scenario, results are good and other countries follow."
+        },
+        {
+          "year": "2030",
+          "event": "In this scenario, larger trials confirm that light-based eye therapy is safe, and public insurers in several countries agree to pay for it."
+        },
+        {
+          "year": "2034",
+          "event": "In this scenario, a binding agreement on neural data makes the patient's consent the rule for every device."
+        },
+        {
+          "year": "2040",
+          "event": "In this scenario, neighbourhood clinics fit the glasses, and patients decide request by request who sees the data."
+        }
+      ],
+      "winners": [
+        "Patients in countries where insurance pays",
+        "Neighbourhood clinics that can offer the treatment",
+        "Device makers that earn trust with clear consent"
+      ],
+      "losers": [
+        "Patients in countries where insurance does not pay",
+        "Data brokers and advertisers who are told no",
+        "Companies whose business depends on selling user data"
+      ],
+      "signposts": [
+        "Six of the ten participants in the Pittsburgh eye study had gains large enough to count as clinically meaningful [s3].",
+        "China added brain-computer interface procedures to its national medical pricing catalogue in 2025 and capped their costs [s23].",
+        "Vermont passed a privacy law in 2026 that treats neural data as sensitive data and imposes consent requirements. It takes effect in January 2028 [s27]."
+      ]
     },
     {
       "quadrant": "+-",
       "name": "Brain Subscription",
       "oneLiner": "Brain implants become cheap monthly plans, and the platforms keep the neural data.",
-      "body": "At 7:30 on a rainy Monday in January 2040, Jonas Reyes squeezes onto a crowded train in Manila with a coffee in one hand and his phone in the other. Under his scalp a coin-sized implant keeps the tremor in his right hand at bay. It costs him twenty-nine dollars a month, less than his phone plan.\n\nTen years ago a tremor like his meant a long wait and a surgeon's calendar. Now a clinic in a shopping mall fits the device in forty minutes. Jonas draws building plans for a living, and the lines on his screen come out steady again.\n\nThe app glows green. It adjusts his stimulation a few times an hour by reading his brain activity. It also shows a banner: Your focus score is high today. Upgrade to premium? Jonas has learned to scroll past. He knows his insurer buys anonymised summaries of that data. He knows his rates drop when he sleeps well and rise when he does not. He signed the terms, as did everyone in his office.\n\nAt lunch he meets a colleague who switched providers and lost three months of settings. They compare apps the way people once compared phones. One provider runs ads on its free tier.\n\nOn the way home Jonas notices that his hand is perfectly steady on the rail. He decides to read the terms again tonight, and falls asleep before he does.",
+      "body": "It is 7:30 on a rainy Monday in January 2040. In this future, Jonas Reyes squeezes onto a crowded train in Manila with a coffee in one hand and his phone in the other. Under his scalp, a coin-sized implant keeps the tremor in his right hand at bay. It costs him twenty-nine dollars a month, less than his phone plan.\n\nIn this world, a clinic in a shopping mall fits the device in forty minutes. Jonas draws building plans for a living, and the lines on his screen come out steady again. The app glows green. It reads his brain activity and adjusts the stimulation a few times an hour. It also shows a banner. Your focus score is high today. Upgrade to premium?\n\nThe medical core of this story is real. In deep brain stimulation, an implanted device sends electrical signals to targeted brain areas, a bit like a pacemaker. A version that adjusts itself to the patient was approved in the US for Parkinson's disease in 2025, and it needs surgery [s10]. The scenario assumes that the operation shrinks to a quick routine and that the price falls with every new customer.\n\nAccess is wide here because platforms pay part of the bill. They want as many users as possible, so they sell the implant cheaply and earn on the plan and the data. That is how someone on an ordinary salary gets a therapy that used to belong to big hospitals.\n\nWeak rules make the model work. Jonas knows that his insurer buys summaries of his brain data. His rates drop when he sleeps well and rise when he does not. He signed the terms, as did everyone in his office. Today's consumer market shows where this habit could come from. The 2024 Neurorights Foundation review looked at 30 companies that sell neurotechnology to consumers. It found that 29 of them appear to have access to the user's neural data without meaningful limits [s22]. This future applies the same terms to implants.\n\nAt lunch Jonas meets a colleague who switched providers and lost three months of settings. Leaving is possible, but it hurts, because the settings that keep a hand steady stay with the company.\n\nMost people in this world would still call it progress. Millions who once shook, or lay awake, or could not work now can. The price is harder to see. It sits in a contract that nobody finishes reading.\n\nOn the way home, Jonas notices that his hand is perfectly steady on the rail. He decides to read the terms again tonight, and falls asleep before he does.",
       "startupIdeas": [
         {
           "id": "settings-passport",
           "title": "Settings passport",
           "pitch": "Take your implant settings with you when you switch providers.",
-          "problem": "Users lose their implant settings when they switch providers.",
+          "problem": "In this future, users lose their implant settings when they switch providers.",
           "solution": "A neutral service that exports and imports stimulation settings between providers with the user's consent.",
           "targetCustomer": "Implant users and clinics",
-          "whyNow": "An adaptive deep brain stimulation system that adjusts itself to the patient is already FDA-approved [s10]."
+          "whyNow": "A deep brain stimulation system that adjusts itself to the patient is already FDA-approved [s10]."
         }
       ],
-      "lockedIdeas": 1
+      "lockedIdeas": 1,
+      "whatsDifferent": [
+        "An implant is sold like a phone plan, with a monthly fee, tiers and upgrades.",
+        "The platform holds the brain data and the personal settings.",
+        "Insurers and advertisers can buy what the devices reveal.",
+        "Switching providers can mean losing the settings that make the therapy work."
+      ],
+      "path": [
+        {
+          "year": "2026",
+          "event": "Devices that read brain and muscle signals ship to consumers at commercial scale, says the law firm Davis Wright Tremaine [s25]."
+        },
+        {
+          "year": "2029",
+          "event": "In this scenario, implant surgery becomes a short routine procedure and private clinic chains start to offer it."
+        },
+        {
+          "year": "2033",
+          "event": "In this scenario, the first provider sells an implant with a monthly plan and pays for the discount with user data."
+        },
+        {
+          "year": "2040",
+          "event": "In this scenario, a handful of platforms run most implants, and the terms of service matter more than the law."
+        }
+      ],
+      "winners": [
+        "People on ordinary incomes who get relief early",
+        "Platforms that collect fees and data at once",
+        "Insurers that can price risk with brain data"
+      ],
+      "losers": [
+        "Users whose bad nights raise their insurance rates",
+        "People who want to switch providers",
+        "Doctors, whose advice competes with an app"
+      ],
+      "signposts": [
+        "At the 30 companies in the 2024 review, 20 say in their policies that they can share personal information with third parties under certain circumstances [s22].",
+        "Lawyers at Davis Wright Tremaine found no major provider that explicitly prohibits using device outputs for decisions such as insurance underwriting [s25].",
+        "The first adaptive brain stimulation system is approved in the US and available in Europe [s10]."
+      ]
     },
     {
       "quadrant": "-+",
       "name": "Careful Clinics",
       "oneLiner": "Brain therapies stay rare and costly, and patients keep tight control over their data.",
-      "body": "At 3:15 on a grey Thursday in November 2040, Dr Lucia Fernandes washes her hands for the third time and enters a quiet operating room in Porto. On the table lies Marta, a nine-year-old with a rare movement disorder. Her parents waited four years for this slot. The hospital performs six such brain gene therapies a year, and every one is reviewed by an ethics board that includes a patient representative.\n\nThe room smells of antiseptic and warm plastic. A fine needle, guided by a camera, will deliver a single dose of a modified virus into a small area of Marta's brain. The treatment costs more than a house, and the national health service pays for it only after a committee has weighed the case.\n\nLucia's team is small and tired. Outside, the waiting list is longer than any of them can bear to read. In rural regions there is no neurologist for hundreds of kilometres. The few devices that exist stay in hospital vaults. Marta's brain data never leaves the building, and her parents can ask for a printout at any time.\n\nTwo hours later Lucia rests her forehead against the cool tile in the corridor. She does not yet know whether it worked. In three weeks she will see Marta lift a spoon, or she will not.\n\nEvery success in this world is celebrated like a birth. Every failure is mourned the same way.",
+      "body": "It is 2040, and in this future your niece Mila is three years old. Her eyes keep rolling up in sudden attacks, and she can barely control her body. She has AADC deficiency. The one hospital in the country that treats it can take six children a year. The health service pays only after a committee has checked every case. Mila is number fourteen on the list. That means two more years.\n\nThe disease is real, and very rare. Patients cannot make dopamine [s12], and many have attacks in which muscle spasms turn the eyes upwards [s18]. The exact number of patients is unknown. A study from 2023 described 348 of them [s17]. In November 2024 the US approved a gene therapy, infused into the brain in one surgical session. It leads the brain to produce more dopamine [s20].\n\nWaiting matters. In three trials with 26 patients and no control group, the authors reported improvements in all treated participants, and younger age was associated with greater improvement [s21]. The treatment has limits too. The committee that reviewed it for the English health service found it highly uncertain whether it brings most patients to full or near-full health. It still recommended the treatment [s18].\n\nIn this scenario, the price never came down. Each therapy serves a handful of families, so there is no mass market to share the cost. Only a few surgical teams can do the work. Every slot is discussed, documented and argued over.\n\nThen a message arrives. A company offers to pay for Mila's treatment abroad, next month. All it wants in return is her brain data, to build cheaper therapies. In this future, that deal is illegal. Brain data stays with the patient and the family, and nobody may sell it. The law was written to protect children like Mila from exactly this kind of pressure. Tonight it also keeps her on the list.\n\nThis is where the two forces grind against each other. Strict rules keep families safe from companies that would use their fear. The same rules make data scarce, and that slows down the research that might make therapies cheaper. Both sides of the argument have a point, and your family has to live between them.\n\nYou wait. Two years later, it is Mila's turn, and she gets her treatment. A year after that, she holds a spoon by herself. Everyone at the table goes quiet, and then everyone talks at once.\n\nIn this world every success is celebrated like a birth. You will still wonder what those two years could have given her. Would you sell your child's brain data to get her treated sooner?",
       "startupIdeas": [
         {
           "id": "rare-case-matching-network",
           "title": "Rare-case matching network",
           "pitch": "A platform that matches patients with centres, trials and travel support, with patient-owned records.",
-          "problem": "Families do not know which hospital offers a brain therapy or a trial slot.",
+          "problem": "In this future, families struggle to find out which hospital offers a brain therapy or a trial slot.",
           "solution": "A platform that matches patients with centres, trials and travel support, with patient-owned records.",
           "targetCustomer": "Families and specialist hospitals",
-          "whyNow": "The first gene therapy given directly into the brain was approved for a disease with about 120 known patients worldwide [s11]."
+          "whyNow": "In November 2024 the US approved a gene therapy that is given directly into the brain [s12]. The disease it treats is very rare. A 2023 study described 348 patients, and the exact number is unknown [s17]."
         }
       ],
-      "lockedIdeas": 1
+      "lockedIdeas": 1,
+      "whatsDifferent": [
+        "One hospital per country may offer a therapy, for a few patients a year.",
+        "A committee decides on every single case before the health service pays.",
+        "Brain data stays with the family, and selling it is a crime.",
+        "The hardest question is time, because the list moves slowly and children grow."
+      ],
+      "path": [
+        {
+          "year": "2024",
+          "event": "The US approves Kebilidi for AADC deficiency, to be given in centres that specialise in brain surgery on children [s20]."
+        },
+        {
+          "year": "2029",
+          "event": "In this scenario, more brain gene therapies are approved, each for a tiny group of patients and each with a price in the millions."
+        },
+        {
+          "year": "2033",
+          "event": "In this scenario, a scandal over traded patient data leads to a ban on selling brain data."
+        },
+        {
+          "year": "2040",
+          "event": "In this scenario, care is safe and well supervised, and the waiting lists run for years."
+        }
+      ],
+      "winners": [
+        "Families who want their child's data to stay private",
+        "The few hospitals with the right surgical teams",
+        "Patients who do reach the top of the list"
+      ],
+      "losers": [
+        "Children who grow older while they wait",
+        "Researchers who need larger sets of data",
+        "Families far away from a specialist centre"
+      ],
+      "signposts": [
+        "The list price for a 0.5 ml solution of Upstaza in England is 3,010,451 pounds before VAT, and before a confidential discount for the health service [s19].",
+        "The FDA says Kebilidi should be given in a centre that specialises in brain surgery on children [s20].",
+        "Several of the US bills on neural data from 2026 require consent before companies may process it [s13]."
+      ]
     },
     {
       "quadrant": "--",
       "name": "Gated Minds",
       "oneLiner": "Brain therapies are a luxury product, and the companies keep the data and the keys.",
-      "body": "At 6 a.m. on a March morning in 2040, Tariq Haddad opens the glass doors of a private neuro-resort on a palm-lined island off Dubai. He has worked here for six years as a concierge and has never been through the treatment he helps others book. A full light-based vision implant costs more than he earns in thirty years.\n\nInside, guests drink green juice and wait for their appointments. Each one carries a membership card that opens a vault of personal settings. The settings belong to the company. Guests agree that their brain data may train the next generation of products, and the company decides which clinics may service the devices. Updates arrive overnight, and a rival's implant will not talk to this one.\n\nThe results are real. A retired pilot who had gone blind sees the sunrise over the water and cries at breakfast. Tariq feels glad for him and sad for his own mother, who lives in a flat in Amman and has never been offered the same help.\n\nThe public hospitals in the region run waiting lists measured in decades. Charities send volunteers with portable eye scanners, but there are few devices to follow up with.\n\nAt noon Tariq closes the booking system and steps out onto the terrace. A guest in sunglasses waves to him with a hand that no longer shakes. Tariq waves back.",
+      "body": "It is 6 a.m. on a March morning in 2040. In this future, Tariq Haddad opens the glass doors of a private neuro-resort on a palm-lined island off Dubai. He has worked here for six years as a concierge and has never been through the treatment he helps others book. A full light-based vision implant costs more than he earns in thirty years.\n\nInside, guests drink green juice and wait for their appointments. Each one carries a membership card that opens a vault of personal settings. The settings belong to the company. Guests agree that their brain data may train the next generation of products, and the company decides which clinics may service the devices. Updates arrive overnight. A rival's implant will not talk to this one.\n\nIn this scenario, therapies stayed expensive because nobody forced a change. Public insurers looked at the prices and stepped back. Private providers built for the few who could pay, and found that a small group of wealthy members was enough. Gene therapies can already cost millions of dollars [s11].\n\nRules on data never caught up either. The resort works like a club, and the contract is the only law inside. A guest who leaves loses the settings, the updates and the technician who knows the device.\n\nSomething like this has happened before. IEEE Spectrum reported in 2022 that the company Second Sight had abandoned support for blind patients who had received its retinal implant. More than 350 people around the world had one [s24]. Their devices depended on one company, and that company had moved on. In this future, such dependence is part of the business plan.\n\nThe results are real. A retired pilot who had gone blind sees the sunrise over the water and cries at breakfast. Tariq feels glad for him and sad for his own mother, who lives in a flat in Amman and has never been offered the same help. In this world, the public hospitals nearby have waiting lists measured in decades.\n\nThe gap already has a shape today. The WHO says low-income countries have up to 82 times fewer neurologists per person than high-income ones [s5]. This scenario takes that gap and adds a membership fee.\n\nAt noon Tariq closes the booking system and steps out onto the terrace. A guest in sunglasses waves to him with a hand that no longer shakes. Tariq waves back. He knows her settings are stored two floors below, and that she could not take them with her if she tried.",
       "startupIdeas": [
         {
           "id": "safe-care-navigator",
           "title": "Safe care navigator",
           "pitch": "An independent service that audits clinics and contracts and helps patients compare options.",
-          "problem": "Patients abroad cannot judge which neuro clinics are safe and honest about data.",
+          "problem": "In this future, patients abroad cannot judge which neuro clinics are safe and honest about data.",
           "solution": "An independent service that audits clinics and contracts and helps patients compare options.",
           "targetCustomer": "Patients and families considering treatment abroad",
-          "whyNow": "Brain therapies are expensive and the rules differ by country."
+          "whyNow": "Gene therapies can cost millions of dollars [s11], and the rules on neural data differ between US states [s13]."
         }
       ],
-      "lockedIdeas": 1
+      "lockedIdeas": 1,
+      "whatsDifferent": [
+        "Treatment is a membership for people who can pay for it themselves.",
+        "The company owns the settings and the data, and picks who may repair the device.",
+        "Public health systems offer waiting lists and little else.",
+        "If the provider closes or changes course, patients are left with a device nobody supports."
+      ],
+      "path": [
+        {
+          "year": "2022",
+          "event": "IEEE Spectrum reports on blind patients whose retinal implants are obsolete and no longer supported [s24]."
+        },
+        {
+          "year": "2029",
+          "event": "In this scenario, public insurers in many countries decline to pay for new brain therapies, and private clinics take over."
+        },
+        {
+          "year": "2034",
+          "event": "In this scenario, attempts to agree on common rules for neural data fail, and contracts fill the gap."
+        },
+        {
+          "year": "2040",
+          "event": "In this scenario, a few resorts and clinic groups hold the devices, the data and the keys."
+        }
+      ],
+      "winners": [
+        "Wealthy patients who get the newest devices first",
+        "Private clinic groups with loyal members",
+        "Places that attract medical travellers"
+      ],
+      "losers": [
+        "Patients who depend on public hospitals",
+        "Members who want to leave their provider",
+        "Independent clinics that are not allowed to service the devices"
+      ],
+      "signposts": [
+        "Second Sight sold its Argus II eye implant for around 150,000 dollars in the US and still did not make a profit, according to its co-founder [s24].",
+        "UNESCO's recommendation on neurotechnology is not legally binding [s14].",
+        "Only 18 percent of WHO member states report dedicated funding for neurological disorders [s5]."
+      ]
     }
   ],
   "videos": {
@@ -147,7 +304,7 @@
       "date": "2026-10-05",
       "url": "https://www.aljazeera.com/amp/news/2026/10/5/nobel-medicine-prize-honours-us-and-german-scientists-for-optogenetics-work",
       "quote": "makes it possible to switch on, or off, the activity of individual nerve cells in a living brain",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "s2",
@@ -155,8 +312,8 @@
       "publisher": "Euronews",
       "date": "2026-10-05",
       "url": "https://www.euronews.com/2026/10/05/nobel-prize-2026-kicks-off-who-will-win-the-medicine-award",
-      "quote": "German scientists Georg Nagel, Peter Hegemann and US scientist Karl Deisseroth won the Prize",
-      "checked": "2026-12-27"
+      "quote": "German scientists Georg Nagel, Peter Hegemann and US scientist Karl Deisseroth won the Prize ... The Nobel Prize in Physiology or Medicine 2026 is awarded for optogenetics",
+      "checked": "2026-12-28"
     },
     {
       "id": "s3",
@@ -164,17 +321,17 @@
       "publisher": "UPMC / University of Pittsburgh",
       "date": "2026-10-07",
       "url": "https://www.upmc.com/media/news/100726-upmc-optogenetic-therapy",
-      "quote": "seven of the 10 participants had improved light sensitivity",
-      "checked": "2026-12-27"
+      "quote": "seven of the 10 participants had improved light sensitivity, and six made gains large enough to be considered clinically meaningful. While the treatment did not restore normal vision or the ability to read, some participants became better able to detect when an object was present, determine where it was located and reach toward it accurately while using the goggles. ... the team delivered a gene that produces a light-sensing protein known as ChrimsonR into surviving retinal ganglion cells, via a single injection into the eye. ... The user wears specialized goggles with a built-in camera ... A projector within the glasses sends back to the eye these patterns of light ... 10 people with advanced retinitis pigmentosa who were legally blind with little or no remaining vision. In this small, early-stage trial ... found evidence that visual signals reached and were processed by the visual cortex",
+      "checked": "2026-12-28"
     },
     {
       "id": "s4",
-      "title": "Else Kröner Fresenius Center for Optogenetic Therapies: Notifications",
-      "publisher": "Universitätsmedizin Göttingen (EKFZ)",
-      "date": "2026-12",
-      "url": "https://ekfz.uni-goettingen.de/en/?p=6450",
-      "quote": "optical cochlear implants generate more precise neural signals than electrical models",
-      "checked": "2026-12-27"
+      "title": "Für ein verbessertes Hörerlebnis: optische Cochlea-Implantate erzeugen präzisere Nervensignale als elektrische Modelle (in German)",
+      "publisher": "Universitätsmedizin Göttingen",
+      "date": "2026-11-05",
+      "url": "https://www.umg.eu/presse/news-detail/news-detail/detail/news/fuer-ein-verbessertes-hoererlebnis-optische-cochlea-implantate-erzeugen-praezisere-nervensignale-als-elektrische-modelle/",
+      "quote": "Forschende unter Federführung der Universitätsmedizin Göttingen (UMG) haben im Tiermodell gezeigt, dass optische Cochlea-Implantate besser unterscheidbare Nervensignale hervorrufen als herkömmliche elektrische Implantate.",
+      "checked": "2026-12-28"
     },
     {
       "id": "s5",
@@ -182,8 +339,8 @@
       "publisher": "World Health Organization",
       "date": "2025-10-14",
       "url": "https://www.who.int/news/item/14-10-2025-11-million-lives-lost-each-year-urgent-action-needed-on-neurological-care",
-      "quote": "neurological conditions now affect more than 40% of the global population ... over 3 billion people",
-      "checked": "2026-12-27"
+      "quote": "neurological conditions now affect more than 40% of the global population ... over 3 billion people ... only 18% (34 countries) report having dedicated funding to address them ... Only 25% of Member States (49 countries) include neurological disorders in their universal health coverage benefit packages. ... low-income countries facing up to 82 times fewer neurologists per 100 000 people compared to high-income nations",
+      "checked": "2026-12-28"
     },
     {
       "id": "s6",
@@ -191,8 +348,8 @@
       "publisher": "News-Medical",
       "date": "2024-03-18",
       "url": "https://www.news-medical.net/news/20240318/Global-health-burden-of-neurological-conditions-is-much-greater-than-previously-understood-study-reveals.aspx",
-      "quote": "Over 80% of neurological deaths and health loss occur in low- and middle-income countries (LMICs)",
-      "checked": "2026-12-27"
+      "quote": "Over 80% of neurological deaths and health loss occur in low- and middle-income countries (LMICs) ... has risen substantially over the past 30 years due to the growth and ageing of the global population as well as increased exposure to environmental, metabolic, and lifestyle risk factors",
+      "checked": "2026-12-28"
     },
     {
       "id": "s7",
@@ -200,8 +357,8 @@
       "publisher": "Xinhua via People's Daily Online",
       "date": "2026-03-14",
       "url": "https://en.people.cn/n3/2026/0314/c90000-20436044.html",
-      "quote": "has recently approved the registration application for an Implantable Brain Computer Interface (BCI)",
-      "checked": "2026-12-27"
+      "quote": "has recently approved the registration application for an Implantable Brain Computer Interface (BCI) for Hand Motor Augmentation ... marking the world's first market launch of an invasive BCI medical device ... enabling them to control a pneumatic glove through brain signals",
+      "checked": "2026-12-28"
     },
     {
       "id": "s8",
@@ -210,7 +367,7 @@
       "date": "2026-07-06",
       "url": "https://english.casad.cas.cn/newsroom/ma/202607/t20260706_1176268.html",
       "quote": "has completed 16 implantations and is expected to be piloted in qualified Grade-A tertiary hospitals nationwide in 2027",
-      "checked": "2026-12-27"
+      "checked": "2026-12-28"
     },
     {
       "id": "s9",
@@ -218,8 +375,8 @@
       "publisher": "UC Davis Health",
       "date": "2025-02-11",
       "url": "https://health.ucdavis.edu/nursing/news/headlines/brain-computer-interface-study-wins-2025-top-ten-clinical-research-achievement-award-/2025/02",
-      "quote": "The man was able to communicate his intended speech within minutes of activating the system.",
-      "checked": "2026-12-27"
+      "quote": "In July 2023, Brandman implanted sensors in the brain of a man with severely impaired speech due to ALS. The man was able to communicate his intended speech within minutes of activating the system. ... translates brain signals into speech with up to 97% accuracy ... It can interpret brain signals when the user tries to speak and turns them into text that is “spoken” aloud by the computer. ... The trial is still enrolling participants.",
+      "checked": "2026-12-28"
     },
     {
       "id": "s10",
@@ -227,17 +384,16 @@
       "publisher": "AJMC",
       "date": "2025-02-26",
       "url": "https://ajmc.com/view/adaptive-deep-brain-stimulation-technology-receives-fda-approval-for-parkinson-disease",
-      "quote": "The FDA approved adaptive deep brain stimulation (aDBS) and electrode identifier technology, called BrainSense Adaptive, for people living with Parkinson disease.",
-      "checked": "2026-12-27"
+      "quote": "The FDA approved adaptive deep brain stimulation (aDBS) and electrode identifier technology, called BrainSense Adaptive, for people living with Parkinson disease. ... offering personalized therapy through automatic adjustments to patients' needs ... Similar to a cardiac pacemaker for the brain, DBS involves surgically implanting a neurostimulator that sends electrical signals to targeted brain areas ... Medtronic. February 24, 2025. ... are now available in Europe",
+      "checked": "2026-12-28"
     },
     {
       "id": "s11",
-      "title": "First brain-administered AAV gene therapy approved for rare genetic disease",
-      "publisher": "BioXconomy",
-      "date": "2025-03-04",
-      "url": "https://www.bioxconomy.com/modalities/first-brain-administered-aav-gene-therapy-approved-for-rare-genetic-disease",
-      "quote": "Upstaza is valued at £3 million for a single dose in the UK.",
-      "checked": "2026-12-27"
+      "title": "Cell and Gene Therapy (CGT) Access Model",
+      "publisher": "US Centers for Medicare & Medicaid Services",
+      "url": "https://www.cms.gov/priorities/innovation/innovation-models/cgt",
+      "quote": "gaining access to these potentially life-changing treatments is difficult because they can cost millions of dollars",
+      "checked": "2026-12-28"
     },
     {
       "id": "s12",
@@ -245,8 +401,8 @@
       "publisher": "AJMC",
       "date": "2024-11-14",
       "url": "https://ajmc.com/view/fda-approves-gene-therapy-to-treat-aadc-deficiency",
-      "quote": "Respiratory and cardiac arrest were both reported within 24 hours of the procedure.",
-      "checked": "2026-12-27"
+      "quote": "as the FDA announced on November 13, 2024 ... which is the first gene therapy available in the US capable of being administered to the brain directly ... are unable to synthesize dopamine ... Respiratory and cardiac arrest were both reported within 24 hours of the procedure ... Dyskinesia was the most common adverse reaction overall (77%)",
+      "checked": "2026-12-28"
     },
     {
       "id": "s13",
@@ -254,8 +410,8 @@
       "publisher": "Cooley LLP",
       "date": "2026-02-24",
       "url": "https://www.cooley.com/news/insight/2026/2026-02-23-your-brain-their-rules-the-growing-patchwork-of-neural-data-regulation",
-      "quote": "nine bills that would regulate neural data to varying degrees have been introduced across six US states",
-      "checked": "2026-12-27"
+      "quote": "nine bills that would regulate neural data to varying degrees have been introduced across six US states ... Colorado, California, Montana and Connecticut have enacted statues regulating neural data as a distinct category of personal information. ... the 2026 neural data bills generally require companies to obtain consent from individuals before processing neural data",
+      "checked": "2026-12-28"
     },
     {
       "id": "s14",
@@ -263,8 +419,8 @@
       "publisher": "Covington & Burling, Global Policy Watch",
       "date": "2026-01-12",
       "url": "https://www.globalpolicywatch.com/2026/01/unesco-adopts-first-global-framework-on-neurotechnology-ethics/",
-      "quote": "While not legally-binding, the Recommendation states",
-      "checked": "2026-12-27"
+      "quote": "On November 12, 2025, UNESCO’S General Conference adopted its Recommendation on the Ethics of Neurotechnology ... While not legally-binding, the Recommendation states",
+      "checked": "2026-12-28"
     },
     {
       "id": "s15",
@@ -272,8 +428,8 @@
       "publisher": "The Transmitter",
       "date": "2026-01-22",
       "url": "https://www.thetransmitter.org/funding/neuroscience-brain-initiative-gain-budget-in-bad-nih-funding-bill/",
-      "quote": "The final 2026 spending plan includes ... a 33 percent boost to the BRAIN Initiative.",
-      "checked": "2026-12-27"
+      "quote": "President Trump signed the Consolidated Appropriations Act into law on 3 February 2026. The final 2026 spending plan includes a modest budget increase for the National Institutes of Health and a 33 percent boost to the BRAIN Initiative, but it maintains a multiyear funding approach that could limit the number of grants awarded.",
+      "checked": "2026-12-28"
     },
     {
       "id": "s16",
@@ -281,8 +437,109 @@
       "publisher": "Frontiers in Neuroscience (PMC)",
       "date": "2024-06-19",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11219564/",
-      "quote": "transcranial ultrasound (TUS) offers highly focal stimulation not only on the cortical surface but also in deep brain structures",
-      "checked": "2026-12-27"
+      "quote": "transcranial ultrasound (TUS) offers highly focal stimulation not only on the cortical surface but also in deep brain structures ... The majority of available literature consists of uncontrolled pilot trials or feasibility studies with limited sample size",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s17",
+      "title": "Prevalence of DDC genotypes in patients with aromatic L-amino acid decarboxylase (AADC) deficiency and in silico prediction of structural protein changes",
+      "publisher": "Molecular Genetics and Metabolism (University of Verona repository)",
+      "date": "2023-07",
+      "url": "https://iris.univr.it/retrieve/87850984-d209-4594-bba1-1930c7d6ed6a/1-s2.0-S1096719223002548-main.pdf",
+      "quote": "The exact prevalence of AADC deficiency, the number of patients, and the variant and genotype prevalence are not known. ... 348 patients with AADC deficiency, 121 of whom were previously not reported",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s18",
+      "title": "Eladocagene exuparvovec for treating AADC deficiency: Committee discussion",
+      "publisher": "NICE",
+      "date": "2023-04-19",
+      "url": "https://www.nice.org.uk/guidance/hst26/chapter/3-Committee-discussion",
+      "quote": "oculogyric crises, which are episodes of involuntary muscle spasm that results in upwards deviation of the eyes ... it was highly uncertain whether treatment would provide full or near-full health for most people with AADC deficiency ... The committee concluded that eladocagene exuparvovec is recommended for routine use in the NHS",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s19",
+      "title": "Eladocagene exuparvovec for treating AADC deficiency: Information about the treatment",
+      "publisher": "NICE",
+      "date": "2023-04-19",
+      "url": "https://www.nice.org.uk/guidance/HST26/chapter/2-information-about-eladocagene-exuparvovec",
+      "quote": "The price for a 0.5 ml solution for infusion of eladocagene exuparvovec is £3,010,451 (excluding VAT ... This makes eladocagene exuparvovec available to the NHS with a discount. The size of the discount is commercial in confidence.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s20",
+      "title": "FDA Approves First Gene Therapy for Treatment of Aromatic L-amino Acid Decarboxylase Deficiency",
+      "publisher": "US Food and Drug Administration",
+      "date": "2024-11-14",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-treatment-aromatic-l-amino-acid-decarboxylase-deficiency",
+      "quote": "Kebilidi is administered via four infusions in one surgical session into a large structure in the brain involved in motor control. Kebilidi should be administered in a medical center that specializes in pediatric stereotactic neurosurgery ... treatment results in the expression of AADC and subsequent increase in the production of dopamine",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s21",
+      "title": "Long-term efficacy and safety of eladocagene exuparvovec in patients with AADC deficiency",
+      "publisher": "Molecular Therapy (PMC)",
+      "date": "2022-02-02",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822132",
+      "quote": "Twenty-six patients without head control received bilateral intraputaminal infusions ... (eladocagene exuparvovec) ... Three single-arm, open-label clinical trials were included in this study. ... Although improvements were observed in all treated participants, younger age was associated with greater improvement.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s22",
+      "title": "Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies",
+      "publisher": "Neurorights Foundation",
+      "date": "2024-04",
+      "url": "https://perseus-strategies.com/wp-content/uploads/FINAL_Consumer_Neurotechnology_Report_Neurorights_Foundation_April-1-3.pdf",
+      "quote": "29 of the 30 companies (96.67%) appear to have access to the consumer’s neural data and provide no meaningful limitations to this access. ... 20 of the 30 companies (66.67%) mention in their policies that they can, under certain circumstances, share personal information with third parties.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s23",
+      "title": "China Performs First Brain Implant Procedure Under State Pricing",
+      "publisher": "Sixth Tone",
+      "date": "2025-12-01",
+      "url": "https://www.sixthtone.com/news/1017910",
+      "quote": "The surgery cost 6,552 yuan ($925), fully covered by research funding. ... In March, the National Healthcare Security Administration added invasive and non-invasive BCI procedures to the national medical pricing catalogue, setting a cap on their costs.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s24",
+      "title": "Their Bionic Eyes Are Now Obsolete and Unsupported",
+      "publisher": "IEEE Spectrum",
+      "date": "2022-02-15",
+      "url": "https://spectrum.ieee.org/bionic-eye-obsolete",
+      "quote": "Second Sight Medical Devices abandoned support for blind patients who received its bionic eye implant. ... more than 350 other blind people around the world with Second Sight’s implants in their eyes ... Second Sight was selling the Argus II for around $150,000 in the United States ... it wasn’t profitable",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s25",
+      "title": "All the World's Neural Data, No Common Rule",
+      "publisher": "Davis Wright Tremaine LLP",
+      "date": "2026-05-28",
+      "url": "https://www.dwt.com/blogs/privacy--security-law-blog/2026/05/all-the-neural-data-and-no-common-rule-2026",
+      "quote": "are now shipping to consumers at commercial scale ... we have not found any major providers make explicit prohibitions on the use of device outputs in high-stakes decision-making (e.g., employment determinations, insurance underwriting ... there is no consistent definition across jurisdictions, and consumer contracts rarely use the term at all",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s26",
+      "title": "Even Chile’s Neurorights Leave Inferred Mental Data in a Gray Zone",
+      "publisher": "Stanford Law School",
+      "date": "2026-04-27",
+      "url": "https://law.stanford.edu/2026/04/27/even-chiles-neurorights-leave-inferred-mental-data-in-a-gray-zone/",
+      "quote": "In a 2023 decision, the Supreme Court ordered Emotiv, a US consumer-neurotechnology company, to delete the brain-activity data of a Chilean user collected through its Emotiv Insight headset.",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "s27",
+      "title": "From Maple to Mind Taps: New Vermont Law Puts Neurotech on Notice",
+      "publisher": "Cooley LLP",
+      "date": "2026-06-23",
+      "url": "https://www.cooley.com/news/insight/2026/2026-06-23-from-maple-to-mind-taps-new-vermont-law-puts-neurotech-on-notice",
+      "quote": "With the enactment of S.71, the Vermont Data Privacy and Online Surveillance Act, the Green Mountain State has become the fifth state in the nation (after California, Colorado, Connecticut and Montana) to classify “neural data” as “sensitive data” ... the law imposes consent requirements, purpose limitations and assessment obligations ... The act takes effect on January 1, 2028.",
+      "checked": "2026-12-28"
     }
-  ]
+  ],
+  "compare": "Take one person and move her through all four worlds. Your grandmother lost her sight eleven years ago, and it is 2040 each time.\n\nIn Open Circuits, access is wide and rights are strong. She gets the injection and the glasses in the clinic around her corner, her insurance pays, and she decides who sees the data. In Brain Subscription, access is just as wide, but the rights are weak. She gets the glasses even faster, on a monthly plan. The platform keeps the recordings, and what she looks at in the supermarket may shape the advertising she sees that evening.\n\nIn Careful Clinics, access is narrow and rights are strong. A committee puts her on a list, and nobody may touch her data while she waits. She may be too old when her turn comes. In Gated Minds, access is narrow and rights are weak. If the family can pay, she sees your face at a resort by the sea, and the company keeps the settings. If the family cannot, she never hears about the treatment.\n\nThe technology is the same in all four, an injection into the eye and glasses with a camera, as in the 2026 study [s3]. Price and law change everything around it. The step along the first axis decides whether she sees. The step along the second decides who else sees with her.\n\nThe worlds also fail in different ways. Open Circuits leaves out whole countries. Brain Subscription hides its cost in the terms. Careful Clinics makes families pay with time. Gated Minds sorts people by income and then locks the door behind those who got in. Each world also has something people would fight to keep, and that includes the last one, where the treatment works.",
+  "outlook": "In our reading, approvals are moving fastest today. A self-adjusting brain stimulator was approved in the US in 2025 [s10], and China approved a brain implant for the market in 2026 [s7]. Approval says little about who gets treated, though. The strongest signal for wider access is about money. China now caps what public hospitals may charge for brain-computer interface procedures. The first operation billed under the new system cost 6,552 yuan, about 925 dollars, and research funding covered it [s23]. If more countries set prices and insurers start to pay, the future moves towards Open Circuits or Brain Subscription.\n\nData rules are moving too, but unevenly. Vermont's new privacy law, which takes effect in 2028 [s27], and the laws in four other US states [s13] point towards the worlds with strong rights. At the same time there is no consistent definition of neural data across jurisdictions, and consumer contracts rarely use the term at all [s25]. If devices spread faster than rules, we expect Brain Subscription to be the likeliest result. That is our judgement, and it could be wrong.\n\nThe signals for the two narrow worlds are just as real. Prices in the millions [s19] and the need for specialised centres [s20] point to Careful Clinics where the state pays and supervises. They point to Gated Minds where it does not. The case of Second Sight shows how quickly patients can be left alone with a device [s24].\n\nThree things are worth watching in the next years. First, whether a public insurer agrees to pay for a light-based eye therapy. Second, whether a national law gives patients the right to take their settings and data with them. Third, whether the next eye studies include far more than ten people. The first tells you about access, the second about rights, and the third about whether the science can carry any of these futures."
 }
